@@ -1,3 +1,111 @@
-* {
-    background-color:antiquewhite;
+
+body {
+    font-family: "DM Sans", sans-serif;
+    background-attachment: fixed;
+    background-color: #FAF7F1;
 }
+
+
+header{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 40px;
+}
+.navLinks {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+ 
+.navLinks a {
+  color: #172A36;
+  position: relative;
+  text-decoration: none;
+}
+
+.navLinks a:hover{
+  border-bottom: 1px solid #9E5338;
+}
+
+.navAccount{
+  color: #172A36;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid #172A36;
+  border-radius: 1000px;
+  padding: 5px 10px;
+  text-decoration: none; 
+}
+
+.navAccount:hover{
+  background-color: #9E5338;
+}
+
+.accountIcon {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+div{
+  justify-content: center;
+}
+
+.home {
+  display: grid;
+}
+
+footer {
+  background-color: #172A36;
+  position: relative;
+}
+.footerTop{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 20px;
+}
+.footerBottom{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+
+
+.account {
+  width: 85%;
+  margin: 40px auto;
+
+}
+
+.acountTop {
+  padding: 20px;
+  margin-bottom: 30px;
+  justify-content: center;
+  align-items: center;
+}
+
+.accountBottom {
+  padding: 20px;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+}
+
+.accountLeft {
+  width: 30%;
+  border: 1px solid navy;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.accountRight {
+  width: 70%;
+  border: 1px solid;
+}
+
