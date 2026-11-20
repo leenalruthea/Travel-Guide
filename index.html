@@ -20,25 +20,48 @@
             <a href="recommendations.html">Recommendations</a>
             <a href="Contact.html">Contact</a>
         </nav>
-            <a href="account.html"class="navAccount"> 
-                <img src="images/account-icon.svg" alt="account icon" class="accountIcon">
-                <span>Account</span>
-            </a>
+        <a href="account.html" class="navAccount">
+            <img src="images/account-icon.svg" alt="account icon" class="accountIcon">
+            <span>Account</span>
+        </a>
     </header>
     <section class="home">
-        <div class="home-map">
-            <!-- website map -->
+        <div class="homeTop">
+            <div class="homeMap">
+                <div class="mapHeader">
+                    <span class="maptitle">EXPLORE THE MAP</span>
+                    <h3 class="mapCity">AlUla</h3>
+                    <p>Selected heritage destination</p>
+                </div>
+                <!-- website map -->
+            </div>
+            <div class="homeContent">
+                <div class="slideCounter">
+                    <span id="current">01</span>
+                    <span class="counterLine"></span>
+                    <span id="total">05</span>
+                </div>
+                <div class="content">
+                    <p class="t1">JOURNEYS THROUGH TIME</p>
+                    <h2 class="title">Walk through living history</h2>
+                    <p class="location">AlUla</p>
+                    <p class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Et voluptatibus tempore sit corporis rerum! Tempora adipisci libero atque repellat
+                        exercitationem. Repellendus commodi non quas.
+                        Iste dignissimos distinctio tempore repellendus unde.</p>
+                    <a href="landmarks.html" class="discover">
+                        <span>Discover the landmark</span>
+                        <span>→</span>
+                    </a>
+                </div>
+                <div class="control">
+                    <button type="button" class="arrow" id="last">←</button>
+                    <button type="button" class="arrow" id="next">→</button>
+                </div>
+
+            </div>
         </div>
-        <div class="home-content">
-            <p class="t1">Journeys through time</p>
-            <h2 class="title"></h2>
-            <p class="location"></p>
-            <p class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                Et voluptatibus tempore sit corporis rerum! Tempora adipisci libero atque repellat
-                exercitationem. Repellendus commodi non quas.
-                Iste dignissimos distinctio tempore repellendus unde.</p>
-            <a href="#" class="discover">Discover the landmark</a>
-        </div>
+
         <div class="articles">
             <p class="t2">A land of stories</p>
             <h2 class="articlesTitle"></h2>
@@ -50,7 +73,7 @@
             <ul>
                 <li>
                     <details>
-                        <summary>How should I plan a heritage?</summary>
+                        <summary>How should I plan a heritage trip?</summary>
                         <p class="answer">Begin with the region and season. Each listing includes cultural guidance,
                             opening information, and a suggested visit length to help you plan thoughtfully.</p>
                     </details>
@@ -86,21 +109,27 @@
                 <p>Discover the places that shaped the story of Saudi Arabia.</p>
             </div>
             <div class="footerRight">
-                <h4 class="ftitle">Explore</h4>
-                <ul>
-                    <li><a href="#">Landmark</a></li>
-                    <li><a href="#">Events</a></li>
-                    <li><a href="#">Gallery</a></li>
-                </ul>
-                <h4 class="ftitle">Plan</h4>
-                <ul>
-                    <li><a href="#">Recommendations</a></li>
-                    <li><a href="#">Contact Us</a></li>
-                    <li><a href="#">Your Account</a></li>
-                </ul>
+                <div>
+                    <h4 class="ftitle">Explore</h4>
+                    <ul>
+                        <li><a href="landmarks.html">Landmark</a></li>
+                        <li><a href="#">Events</a></li>
+                        <li><a href="#">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="ftitle">Plan</h4>
+                    <ul>
+                        <li><a href="recommendations.html">Recommendations</a></li>
+                        <li><a href="Contact.html">Contact Us</a></li>
+                        <li><a href="account.html">Your Account</a></li>
+                    </ul>
+                </div>
+
             </div>
         </div>
-        <hr>
+
         <div class="footerBottom">
             <p>© 2026 Turath Guide</p>
             <p>Photography on Unsplash</p>
