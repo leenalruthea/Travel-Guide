@@ -3,6 +3,7 @@ body {
     font-family: "DM Sans", sans-serif;
     background-attachment: fixed;
     background-color: #FAF7F1;
+    margin: 0;
 }
 
 
@@ -29,6 +30,9 @@ header{
   border-bottom: 1px solid #9E5338;
 }
 
+.active{
+  border-bottom: 1px solid #9E5338;
+}
 .navAccount{
   color: #172A36;
   display: inline-flex;
@@ -44,13 +48,11 @@ header{
   background-color: #9E5338;
 }
 
+
 .accountIcon {
   width: 18px;
   height: 18px;
   display: block;
-}
-div{
-  justify-content: center;
 }
 
 .home {
@@ -59,22 +61,90 @@ div{
 
 footer {
   background-color: #172A36;
-  position: relative;
+  color: #FAF7F1;
+  padding: 50px 80px 30px;
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
 }
+footer a {
+  color: #FAF7F1;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #9E5338;
+}
+
 .footerTop{
   display: flex;
-  justify-content: space-around;
+  justify-content: space-between;
   align-items: center;
-  gap: 20px;
+  gap: 40px;
+  padding-bottom: 40px ;
+  border-bottom: 1px solid #FAF7F1;
+  
 }
-.footerBottom{
+.footerLeft{
+  text-align: left;
+}
+
+.footerLeft .logo{
+  height: 48px;
+  width: auto;
+  display: block;
+  margin-bottom: 14px;
+  
+}
+.footerLeft p{
+  max-width: 250px;
+  margin: 0;
+}
+.footerRight{
   display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 20px;
+  gap:60px;
+}
+.footerRight ul{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.footerRight li {
+  margin-bottom: 10px;
+}
+.ftitle{
+  color: #9E5338;
+  font-size: 0.90rem;
 }
 
+.footerBottom{
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  font-size: 0.7rem;
+}
+.footerBottom p {
+  margin: 0;
+}
+.lang {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.lang button{
+  background: transparent;
+  color:#FAF7F1;
+  border: none;
+  border-radius: 60px;
+  padding: 0;
+  font-family: "xDM Sans", sans-serif;
+  font-size: 0.7rem;
+}
 
+.lang button:hover{
+  color: #9E5338;
+}
 
 .account {
   width: 85%;
@@ -82,7 +152,7 @@ footer {
 
 }
 
-.acountTop {
+.accountTop {
   padding: 20px;
   margin-bottom: 30px;
   justify-content: center;
