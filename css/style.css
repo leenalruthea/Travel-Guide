@@ -125,7 +125,7 @@ header {
 
 .title {
   color: #172A36;
-  font-family: "Playfair Display", Georgia, serif;
+  font-family: "Playfair Display", serif;
   font-size: 3rem;
   font-weight: bolder;
 }
@@ -149,7 +149,7 @@ header {
   padding-bottom: 10px;
 }
 
-.discover:hover {
+.discover:hover, .explore:hover {
   color: #9E5338;
   border-bottom: 1px solid #9E5338;
 }
@@ -175,6 +175,37 @@ header {
 .arrow:hover {
   color: #9E5338;
 }
+
+.articles {
+  background-color: #172A36;
+  color: #FAF7F1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 100px;
+}
+
+.t2{
+  color: #9E5338;
+  font-size: 0.7rem;
+  gap: 50px;
+  margin: 0;
+}
+
+.articlesTitle{
+  max-width: 650px;
+  font-family: "Playfair Display", serif;
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+.explore {
+  color:#FAF7F1;
+  text-decoration: none;
+  font-size: 0.7rem;
+  border-bottom: 1px solid #FAF7F1;
+  padding-bottom: 10px;
+} 
 
 footer {
   background-color: #172A36;
@@ -265,7 +296,7 @@ footer a:hover {
   border: none;
   border-radius: 60px;
   padding: 0;
-  font-family: "xDM Sans", sans-serif;
+  font-family: "DM Sans", sans-serif;
   font-size: 0.7rem;
 }
 
