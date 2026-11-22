@@ -338,41 +338,6 @@ footer a:hover {
 }
 
 
-body {
-  font-family: "DM Sans", sans-serif;
-  background-color: #FAF7F1;
-  color: #172A36;
-  margin: 0;
-}
-
-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 20px 40px;
-}
-
-header a {
-  color: #172A36;
-  text-decoration: none;
-}
-
-nav {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 20px;
-}
-
-nav a {
-  color: #172A36;
-  text-decoration: none;
-}
-
-nav a:hover {
-  border-bottom: 1px solid #9E5338;
-}
-
 .t1 {
   color: #9E5338;
   font-size: 0.7rem;
