@@ -466,3 +466,16 @@ footer button {
 footer button:hover {
   color: #9E5338;
 }
+
+main section img {
+  width: 340px;
+  height: 220px;
+  border-radius: 10px;
+  border: 1px solid #DFD5C7;
+}
+main img {
+  width: 320px;
+  height: 220px;
+  border-radius: 8px;
+}
+
