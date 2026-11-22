@@ -437,3 +437,114 @@ main img {
   border-radius: 8px;
 }
 
+
+
+
+
+/* css of landmark article */
+.landmarksArticles {
+    display: block;
+    padding: 40px 80px;
+    background-color: #FAF7F1;
+    color: #172A36;
+}
+
+.description {
+    margin-bottom: 35px;
+}
+
+.description .t1 {
+    color: #9E5338;
+    font-size: 0.7rem;
+    margin: 25px 0 10px;
+}
+
+.description h1 {
+    color: #172A36;
+    font-family: "Playfair Display", serif;
+    font-size: 2.8rem;
+    margin: 10px 0;
+}
+
+.description p {
+    color: #172A36;
+    font-size: 0.9rem;
+    margin: 15px 0 30px;
+}
+
+.landmarksArticles hr {
+    border: 0;
+    border-top: 1px solid #DFD5C7;
+}
+
+
+.landmarkBoot {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 35px;
+}
+
+.article {
+    width: 100%;
+    padding: 15px;
+    background-color: #F4EDE4;
+}
+
+.article img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.article h2 {
+    color: #172A36;
+    font-family: "Playfair Display", serif;
+    font-size: 1.5rem;
+    margin: 15px 0;
+}
+
+.article p {
+    color: #172A36;
+    font-size: 0.8rem;
+    line-height: 1.6;
+    margin: 10px 0 20px;
+}
+
+.article h3 {
+    color: #9E5338;
+    font-family: "Playfair Display", serif;
+    font-size: 1rem;
+    margin: 15px 0;
+}
+
+.article ul {
+    padding-left: 20px;
+}
+
+.article li {
+    color: #172A36;
+    font-size: 0.8rem;
+    line-height: 1.8;
+}
+
+
+@media (max-width: 768px) {
+
+    .landmarksArticles {
+        padding: 30px 20px;
+    }
+
+    .description h1 {
+        font-size: 2rem;
+    }
+
+    .landmarkBoot {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* end of article landmark*/
+
+
