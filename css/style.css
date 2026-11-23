@@ -356,7 +356,7 @@ h2 + p {
   margin: 15px 80px 40px;
 }
 
-.articles-section {
+.ar-section {
     display: flex;
     justify-content: center;
     gap: 20px;
