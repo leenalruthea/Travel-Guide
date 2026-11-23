@@ -356,12 +356,13 @@ h2 + p {
   margin: 15px 80px 40px;
 }
 
-section {
-  display: flex;
-  justify-content: center;
-  gap: 20px;
-  padding: 20px 40px;
+.articles-section {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 40px;
 }
+
 
 .Caard {
   width: 40%;
