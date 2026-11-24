@@ -4,56 +4,64 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Acoount</title>
+    <title>Account | Saudi Heritage</title>
     <link rel="stylesheet" href="css/style.css">
+    <!-- External Google Font (Playfair, DM Sans) -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
     <script src="main.js"></script>
 </head>
 
 <body>
     <header>
-        <a href="" class="logo">Turath</a>
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="#">Landmark</a>
-            <a href="#">Recommendations</a>
-            <a href="#">Contact</a>
-            <a href="account.html" class="active">Account</a>
+        <a href="index.html" class="logo">Turath</a>
+        <nav class="navLinks">
+            <a href="index.html" class="active">Home</a>
+            <div class="dropdownheader">
+                <a href="landmarks.html">Landmark</a>
+                <ul class="dropdown">
+                    <li><a href="landmark-articles.html">Articles</a></li>
+                    <li><a href="landmarkevent.html">Events</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+            <a href="recommendations.html">Recommendations</a>
+            <a href="Contact.html">Contact</a>
         </nav>
+        <a href="account.html" class="navAccount">
+            <img src="images/account-icon.svg" alt="account icon" class="accountIcon">
+            <span>Account</span>
+        </a>
     </header>
     <section class="account">
        <div class="accountTop">
             <p class="t1">Your Personal Guide</p>
-            <h1>Welcome back, <span id="name"> </span></h1>
+            <h1 class="name">Welcome back, <span id="name">Leen</span></h1>
        </div> 
-       <hr>
        <div class="accountBottom">
             <div class="accountLeft">
-                <div class="profilePic">
-                    <img src="#" alt="Profile Picture">
-                </div>
                 <div class="profileInfo">
-                    <p class="t1">Email: </p><br>
+                    <p class="t1">Email: </p>
                     <p id="userEmail"></p>
-                    <hr>
-                    <p class="t1">Home Region: </p><br>
+                    <p class="t1">Home Region: </p>
                     <p id="userRegion"></p>
-                    <hr>
-                    <p class="t1">Intrests: </p><br>
-                    <p id="userIntrests"></p>
-                    <hr>
-                    <a href="#" class="edit">Edit Profile: → </a>
+                    <p class="t1">Interests: </p>
+                    <p id="userInterests"></p>
+                    <a href="#" class="edit">Edit Profile → </a>
                 </div>
             </div>
             <div class="accountRight">
                 <div class="wishlist">
-                    <p class="t1">Your Collection</p><br>
-                    <h2>Wishlists</h2>
-                    <a href="landmark.html" class="edit">Explore more → </a>
-                </div>
-                <div class="reviews">
-                    <p class="t1">Your Notes</p><br>
-                    <h2>Reviews</h2>
-
+                    <p class="t1">Your Collection</p>
+                    <div class="wishlistHeader">
+                        <h2 class="wishlistTitle">Wishlists</h2>
+                        <a href="landmarks.html" class="edit">Explore more → </a>
+                    </div>
+                    <div id="wishlistGrid" class="wishlistGrid">
+                        <div class="wishlistCard">
+                            <img src="#" alt="pic">
+                            <h4 class="wtitle">alula</h4>
+                        </div>
+                    </div>
                 </div>
             </div>
        </div>
@@ -61,25 +69,31 @@
     <footer>
         <div class="footerTop">
             <div class="footerLeft">
-                <a href="" class="logo">Turath</a>
+                <a href="index.html" class="logo">Turath</a>
                 <p>Discover the places that shaped the story of Saudi Arabia.</p>
             </div>
             <div class="footerRight">
-                <h4 class="ftitle">Explore</h4>
-                <ul>
-                    <li><a href="#">Landmark</a></li>
-                    <li><a href="#">Events</a></li>
-                    <li><a href="#">Gallery</a></li>
-                </ul>
-                <h4 class="ftitle">Plan</h4>
-                <ul>
-                    <li><a href="#">Recommendations</a></li>
-                    <li><a href="#">Contact Us</a></li>
-                    <li><a href="#">Your Account</a></li>
-                </ul>
+                <div>
+                   <h4 class="ftitle">Explore</h4>
+                    <ul>
+                        <li><a href="landmarks.html">Landmark</a></li>
+                        <li><a href="landmarkevent.html">Events</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul> 
+                </div>
+                
+                <div>
+                    <h4 class="ftitle">Plan</h4>
+                    <ul>
+                        <li><a href="recommendations.html">Recommendations</a></li>
+                        <li><a href="Contact.html">Contact Us</a></li>
+                        <li><a href="account.html">Your Account</a></li>
+                    </ul>
+                </div>
+                
             </div>
         </div>
-        <hr>
+        
         <div class="footerBottom">
             <p>© 2026 Turath Guide</p>
             <p>Photography on Unsplash</p>
