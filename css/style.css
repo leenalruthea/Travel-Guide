@@ -464,18 +464,39 @@ footer a:hover {
   border-bottom: 1px solid #9E5338;
 }
 /*landmarks style starts here */
-main section img {
-  width: 340px;
-  height: 220px;
-  border-radius: 10px;
+.landmark-item {
+  margin: 25px;
+  padding: 20px;
+  background-color: #F4EDE4;
   border: 1px solid #DFD5C7;
+  border-radius: 10px;
 }
 
-main img {
-  width: 320px;
+.landmark-item img {
+  width: 340px;
   height: 220px;
   border-radius: 8px;
 }
+
+.landmark-item h3 {
+  margin-top: 12px;
+  margin-bottom: 8px;
+  color: #172A36;
+}
+
+.landmark-item a {
+  display: inline-block;
+  margin-top: 6px;
+  text-decoration: none;
+  color: #172A36;
+  font-weight: bold;
+}
+
+.landmark-item a:hover {
+  color: blue;
+  text-decoration: none;
+}
+
 /* landmarks style ends here */
 /* css of landmark article */
 .landmarksArticles {
