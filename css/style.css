@@ -692,6 +692,7 @@ figcaption {
   background-color: transparent;
   color: white;
   justify-content: center;
+  display: flex;
 }
 
 .cardButton:hover {
