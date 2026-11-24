@@ -463,7 +463,7 @@ footer a:hover {
   color: #9E5338;
   border-bottom: 1px solid #9E5338;
 }
-
+/*landmarks style starts here */
 main section img {
   width: 340px;
   height: 220px;
@@ -476,7 +476,7 @@ main img {
   height: 220px;
   border-radius: 8px;
 }
-
+/* landmarks style ends here */
 /* css of landmark article */
 .landmarksArticles {
   display: block;
