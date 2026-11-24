@@ -465,23 +465,40 @@ footer a:hover {
 }
 /*landmarks style starts here */
 .landmark-item {
-  margin: 25px;
+  max-width: 500px;
+  margin: 25px auto;
   padding: 20px;
   background-color: #F4EDE4;
   border: 1px solid #DFD5C7;
   border-radius: 10px;
 }
 
+.landmark-item:hover {
+  border-color: #9E5338;
+}
+
 .landmark-item img {
   width: 340px;
   height: 220px;
   border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.landmark-item img:hover {
+  transform: translateY(-6px);
 }
 
 .landmark-item h3 {
   margin-top: 12px;
   margin-bottom: 8px;
   color: #172A36;
+}
+
+.landmark-item p {
+  color: #172A36;
+  line-height: 1.6;
+  margin-top: 4px;
+  margin-bottom: 12px;
 }
 
 .landmark-item a {
@@ -496,8 +513,8 @@ footer a:hover {
   color: blue;
   text-decoration: none;
 }
-
 /* landmarks style ends here */
+
 /* css of landmark article */
 .landmarksArticles {
   display: block;
