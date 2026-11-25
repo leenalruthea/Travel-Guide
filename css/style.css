@@ -601,6 +601,24 @@ footer a:hover {
   color: blue;
   text-decoration: none;
 }
+.landmark-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: auto;
+    text-align: left;
+}
+
+.landmark-item img {
+    width: 150px;
+    height: 100px;
+    object-fit: cover;
+    flex-shrink: 0;
+    margin: 0;
+}
 
 /* landmarks style ends here */
 
