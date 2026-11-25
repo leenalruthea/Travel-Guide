@@ -618,19 +618,20 @@ footer a:hover {
   font-family: "Times New Roman", Georgia, serif;
   font-size: 36px;
   text-align: center;
-  color: #172A36;
-  margin-top: 24px;
+  color: #F4EDE4;
+  margin-top: 0;
   margin-bottom: 10px;
 }
+
 
 .landmarks-desc {
   font-family: "Trebuchet MS", Verdana, sans-serif;
   font-size: 16px;
   text-align: center;
-  color: #16325B;
+  color: #DFD5C7;
   line-height: 1.7;
   max-width: 720px;
-  margin: 0 auto 26px auto;
+  margin: 0 auto;
 }
 .regions-card {
   background-color: #F4EDE4;
@@ -654,6 +655,17 @@ footer a:hover {
   color: #16325B;
   line-height: 1.8;
 }
+.landmarks-banner {
+  background-color: #172A36;
+  border-bottom: 4px solid #9E5338;
+  border-radius: 12px;
+  padding: 28px 20px;
+  margin: 20px auto 30px auto;
+  max-width: 900px;
+  text-align: center;
+}
+
+
 /* landmarks style ends here */
 
 /* css of landmark article */
