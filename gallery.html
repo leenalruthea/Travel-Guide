@@ -1,119 +1,177 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Gallery - Saudi Tourism</title>
+<meta charset="utf-8">
+<title>Photo Gallery - Saudi Tourism</title>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
- <header>
-        <a href="index.html" class="logo">Turath</a>
-        <nav class="navLinks">
-            <a href="index.html">Home</a>
-            <a href="landmarks.html" class="active">Landmark</a>
-            <a href="recommendations.html">Recommendations</a>
-            <a href="Contact.html">Contact</a>
-        </nav>
-        <a href="account.html" class="navAccount">
-            <img src="images/account-icon.svg" alt="account icon" class="accountIcon">
-            <span>Account</span>
-        </a>
-    </header>
+<header>
+    <a href="index.html" class="logo">Turath</a>
+    <nav class="navLinks">
+        <a href="index.html">Home</a>
+        <a href="landmarks.html">Landmark</a>
+        <a href="recommendations.html">Recommendations</a>
+        <a href="Contact.html">Contact</a>
+    </nav>
+    <a href="account.html" class="navAccount">
+        <img src="images/account-icon.svg" alt="account icon" class="accountIcon">
+        <span>Account</span>
+    </a>
+</header>
+
 <main style="max-width: 1000px; width: 100%; margin: 0 auto 40px auto; padding: 0 16px;">
-        <div class="gallery-banner">
-        <h2 class="gallery-title">Moments from Saudi Arabia</h2>
-        <p class="gallery-desc">Quick snapshots from our favorite destinations.</p>
-
-        <section class="gallery-grid">
-    <div class="gallery-card">
-        <img src="images/shafii.jpg" alt="Al-Shafi'i Mosque in Jeddah">
-        <p>Al-Shafi'i Mosque - Jeddah</p>
+    <div class="gallery-banner">
+        <h2 class="gallery-title">Photo Gallery</h2>
+        <p class="gallery-desc">Explore visual moments organized by landmark across Saudi Arabia.</p>
     </div>
 
-    <div class="gallery-card">
-        <img src="images/boulevard.jpg" alt="Riyadh Boulevard Entertainment Zone">
-        <p>Riyadh Boulevard - Riyadh</p>
-    </div>
-
-    <div class="gallery-card">
-        <img src="images/prophet.jpg" alt="The Prophet's Mosque">
-        <p>The Prophet's Mosque - Al-Madinah</p>
-    </div>
-
-    <div class="gallery-card">
-        <img src="images/alula.jpg" alt="Mada'in Saleh heritage site in AlUla">
-        <p>Mada'in Saleh - AlUla</p>
-    </div>
-
-    <div class="gallery-card">
-        <img src="images/diriyah.jpg" alt="At-Turaif District in Diriyah">
-        <p>At-Turaif District - Diriyah</p>
-    </div>
-
-    <div class="gallery-card">
-        <img src="images/neom.jpg" alt="NEOM tourism project">
-        <p>NEOM Future Project - Tabuk</p>
-    </div>
-</section>
-        <div>
-            <h4 class="ftitle">Plan</h4>
-            <ul>
-                <li><a href="recommendations.html">Recommendations</a></li>
-                <li><a href="Contact.html">Contact Us</a></li>
-                <li><a href="account.html">Your Account</a></li>
-            </ul>
-        </div>
-    </div>
-</div>
-
-<div class="footerBottom">
-    <p>© 2026 Turath Guide</p>
-    <p>Photography on Unsplash</p>
-    <div class="lang">
-        <button type="button" onclick="">English</button>
-        <button type="button" onclick="">العربية</button>
-    </div>
-</div>
-    </main>
-
-  <footer>
-        <div class="footerTop">
-            <div class="footerLeft">
-                <a href="" class="logo">Turath</a>
-                <p>Discover the places that shaped the story of Saudi Arabia.</p>
+    <section id="shafii" class="gallery-group">
+        <h3 class="gallery-group-title">Al-Shafi'i Mosque (Jeddah)</h3>
+        <div class="gallery-grid">
+            <div class="gallery-card">
+                <img src="images/shafii-facade.jpg" alt="Al-Shafi'i Mosque facade">
+                <p>Outer Facade</p>
             </div>
-            <div class="footerRight">
-                <div>
-                    <h4 class="ftitle">Explore</h4>
-                    <ul>
-                        <li><a href="landmarks.html">Landmark</a></li>
-                        <li><a href="#">Events</a></li>
-                        <li><a href="Gallery.html">Gallery</a></li>
-                    </ul>
-                </div>
-
-                <div>
-                    <h4 class="ftitle">Plan</h4>
-                    <ul>
-                        <li><a href="recommendations.html">Recommendations</a></li>
-                        <li><a href="Contact.html">Contact Us</a></li>
-                        <li><a href="account.html">Your Account</a></li>
-                    </ul>
-                </div>
-
+            <div class="gallery-card">
+                <img src="images/shafii-minaret.jpg" alt="Al-Shafi'i Mosque minaret">
+                <p>Historic Minaret</p>
+            </div>
+            <div class="gallery-card">
+                <img src="images/shafii-view.jpg" alt="Al-Shafi'i Mosque view">
+                <p>Landmark View</p>
             </div>
         </div>
+    </section>
 
-        <div class="footerBottom">
-            <p>© 2026 Turath Guide</p>
-            <p>Photography on Unsplash</p>
-            <div class="lang">
-                <button type="button" onclick="">English</button>
-                <button type="button" onclick="">العربية</button>
+    <section id="boulevard" class="gallery-group">
+        <h3 class="gallery-group-title">Riyadh Boulevard (Riyadh)</h3>
+        <div class="gallery-grid">
+            <div class="gallery-card">
+                <img src="images/boulevard-lights.jpg" alt="Riyadh Boulevard lights">
+                <p>Night Lights</p>
+            </div>
+            <div class="gallery-card">
+                <img src="images/boulevard-fountain.jpg" alt="Riyadh Boulevard fountain">
+                <p>Fountain Plaza</p>
+            </div>
+            <div class="gallery-card">
+                <img src="images/boulevard-stage.jpg" alt="Riyadh Boulevard stage">
+                <p>Stages & Attractions</p>
             </div>
         </div>
-    </footer>
+    </section>
+
+    <section id="prophet" class="gallery-group">
+        <h3 class="gallery-group-title">The Prophet's Mosque (Al-Madinah)</h3>
+        <div class="gallery-grid">
+            <div class="gallery-card">
+                <img src="images/prophet-umbrellas.jpg" alt="The Prophet's Mosque umbrellas">
+                <p>Plaza Umbrellas</p>
+            </div>
+            <div class="gallery-card">
+                <img src="images/prophet-dome.jpg" alt="The Prophet's Mosque dome">
+                <p>Green Dome</p>
+            </div>
+            <div class="gallery-card">
+                <img src="images/prophet-night.jpg" alt="The Prophet's Mosque at night">
+                <p>Evening View</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="alula" class="gallery-group">
+        <h3 class="gallery-group-title">Mada'in Saleh (AlUla)</h3>
+        <div class="gallery-grid">
+            <div class="gallery-card">
+                <img src="images/alula-tombs.jpg" alt="Mada'in Saleh rock-cut tombs">
+                <p>Rock-Cut Tombs</p>
+            </div>
+            <div class="gallery-card">
+                <img src="images/alula-sunset.jpg" alt="AlUla sunset view">
+                <p>Sunset in AlUla</p>
+            </div>
+            <div class="gallery-card">
+                <img src="images/alula-rocks.jpg" alt="AlUla rock formations">
+                <p>Rock Formations</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="diriyah" class="gallery-group">
+        <h3 class="gallery-group-title">At-Turaif District (Diriyah)</h3>
+        <div class="gallery-grid">
+            <div class="gallery-card">
+                <img src="images/diriyah-mud.jpg" alt="At-Turaif Najdi mud architecture">
+                <p>Najdi Architecture</p>
+            </div>
+            <div class="gallery-card">
+                <img src="images/diriyah-alley.jpg" alt="At-Turaif historic alley">
+                <p>Historic Alleys</p>
+            </div>
+            <div class="gallery-card">
+                <img src="images/diriyah-lights.jpg" alt="At-Turaif night lighting">
+                <p>Evening Lighting</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="neom" class="gallery-group">
+        <h3 class="gallery-group-title">NEOM Future Project (Tabuk)</h3>
+        <div class="gallery-grid">
+            <div class="gallery-card">
+                <img src="images/neom-coast.jpg" alt="NEOM coastline">
+                <p>Coastal View</p>
+            </div>
+            <div class="gallery-card">
+                <img src="images/neom-future.jpg" alt="NEOM futuristic design">
+                <p>Future Design</p>
+            </div>
+            <div class="gallery-card">
+                <img src="images/neom-horizon.jpg" alt="NEOM horizon view">
+                <p>Horizon Scenery</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="footerTop">
+        <div class="footerLeft">
+            <a href="index.html" class="logo">Turath</a>
+            <p>Discover the places that shaped the story of Saudi Arabia.</p>
+        </div>
+        <div class="footerRight">
+            <div>
+                <h4 class="ftitle">Explore</h4>
+                <ul>
+                    <li><a href="landmarks.html">Landmark</a></li>
+                    <li><a href="landmarkevent.html">Events</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="ftitle">Plan</h4>
+                <ul>
+                    <li><a href="recommendations.html">Recommendations</a></li>
+                    <li><a href="Contact.html">Contact Us</a></li>
+                    <li><a href="account.html">Your Account</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="footerBottom">
+        <p>© 2026 Turath Guide</p>
+        <p>Photography on Unsplash</p>
+        <div class="lang">
+            <button type="button" onclick="">English</button>
+            <button type="button" onclick="">العربية</button>
+        </div>
+    </div>
+</footer>
 
 </body>
 </html>
