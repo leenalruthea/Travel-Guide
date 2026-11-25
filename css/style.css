@@ -614,7 +614,24 @@ footer a:hover {
   line-height: 1.6;
   margin: 0;
 }
+.landmarks-title {
+  font-family: "Times New Roman", Georgia, serif;
+  font-size: 36px;
+  text-align: center;
+  color: #172A36;
+  margin-top: 24px;
+  margin-bottom: 10px;
+}
 
+.landmarks-desc {
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  font-size: 16px;
+  text-align: center;
+  color: #16325B;
+  line-height: 1.7;
+  max-width: 720px;
+  margin: 0 auto 26px auto;
+}
 /* landmarks style ends here */
 
 /* css of landmark article */
