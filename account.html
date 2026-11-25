@@ -15,7 +15,7 @@
     <header>
         <a href="index.html" class="logo">Turath</a>
         <nav class="navLinks">
-            <a href="index.html" class="active">Home</a>
+            <a href="index.html">Home</a>
             <div class="dropdownheader">
                 <a href="landmarks.html">Landmark</a>
                 <ul class="dropdown">
@@ -27,12 +27,47 @@
             <a href="recommendations.html">Recommendations</a>
             <a href="Contact.html">Contact</a>
         </nav>
-        <a href="account.html" class="navAccount">
+        <a href="account.html" class="navAccount accountActive">
             <img src="images/account-icon.svg" alt="account icon" class="accountIcon">
             <span>Account</span>
         </a>
     </header>
     <section class="account">
+        <div class="popup">
+            <form action="#" method="post">
+                <table>
+                    <tr>
+                        <td><label for="username">Enter your name: </label></td>
+                        <td><input type="text" id="username" name="username" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="email">Enter you email: </label></td>
+                        <td><input type="email" id="email" name="email" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="password">Enter your password: </label></td>
+                        <td><input type="password" id="password" name="password" required minlength="8"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="coformedpassword">Conform your password: </label></td>
+                        <td><input type="password" id="coformedpassword" name="coformedpassword" required minlength="8"> </td>
+                    </tr>
+                    <tr>
+                        <td><label for="region">Home region: </label></td>
+                        <td><select id="region">
+                            <option value="Arras">Arras</option>
+                            <option value="Riyadh">Riyadh</option>
+                            <option value="AlUla">AlUla</option>
+                            <option value="Makkah">Makkah</option>
+                            <option value="Jeddah">Jeddah</option>
+                        </select></td>
+                    </tr>
+                    <tr>
+                        <td><input type="submit" value="Submit"></td>
+                    </tr>
+                </table> 
+            </form>
+        </div>
        <div class="accountTop">
             <p class="t1">Your Personal Guide</p>
             <h1 class="name">Welcome back, <span id="name">Leen</span></h1>
@@ -70,18 +105,18 @@
         <div class="footerTop">
             <div class="footerLeft">
                 <a href="index.html" class="logo">Turath</a>
-                <p>Discover the places that shaped the story of Saudi Arabia.</p>
+                <p>Your guide to the landmarks of Saudi Arabia.</p>
             </div>
             <div class="footerRight">
                 <div>
-                   <h4 class="ftitle">Explore</h4>
+                    <h4 class="ftitle">Explore</h4>
                     <ul>
                         <li><a href="landmarks.html">Landmark</a></li>
                         <li><a href="landmarkevent.html">Events</a></li>
                         <li><a href="gallery.html">Gallery</a></li>
-                    </ul> 
+                    </ul>
                 </div>
-                
+
                 <div>
                     <h4 class="ftitle">Plan</h4>
                     <ul>
@@ -90,13 +125,13 @@
                         <li><a href="account.html">Your Account</a></li>
                     </ul>
                 </div>
-                
+
             </div>
         </div>
-        
+
         <div class="footerBottom">
             <p>© 2026 Turath Guide</p>
-            <p>Photography on Unsplash</p>
+            <p>IT271 project</p>
             <div class="lang">
                 <button type="button" onclick="">English</button>
                 <button type="button" onclick="">العربية</button>
@@ -104,5 +139,4 @@
         </div>
     </footer>
 </body>
-
 </html>
