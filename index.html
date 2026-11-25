@@ -38,43 +38,39 @@
                 <div class="mapHeader">
                     <span class="maptitle">EXPLORE THE MAP</span>
                     <h3 class="mapCity">AlUla</h3>
-                    <p>Selected heritage destination</p>
+                    <p>Selected destination</p>
                 </div>
                 <!-- website map -->
             </div>
             <div class="homeContent">
                 <div class="slideCounter">
-                    <span id="current">01</span>
+                    <span id="current">1</span>
                     <span class="counterLine"></span>
-                    <span id="total">05</span>
+                    <span id="total">5</span>
                 </div>
                 <div class="content">
-                    <p class="t1">JOURNEYS THROUGH TIME</p>
-                    <h2 class="title">Walk through living history</h2>
+                    <p class="t1">YOUR NEXT DESTINATION</p>
+                    <h2 class="title">Plan your next journey</h2>
                     <p class="location">AlUla</p>
-                    <p class="description">Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                        Et voluptatibus tempore sit corporis rerum! Tempora adipisci libero atque repellat
-                        exercitationem. Repellendus commodi non quas.
-                        Iste dignissimos distinctio tempore repellendus unde.</p>
+                    <p class="description"></p>
                     <a href="landmarks.html" class="discover">
                         <span>Discover the landmark</span>
                         <span>→</span>
                     </a>
                 </div>
                 <div class="control">
-                    <button type="button" class="arrow" id="last">←</button>
-                    <button type="button" class="arrow" id="next">→</button>
+                    <button type="button" onclick="prevSlide()" class="arrow" id="prev">←</button>
+                    <button type="button" onclick="nextSlide()" class="arrow" id="next">→</button>
                 </div>
-
             </div>
         </div>
 
         <div class="articles">
             <p class="t2">A LAND OF STORIES</p>
-            <h2 class="articlesTitle">Saudi Arabia's heritage is a tapestry of ancient trade routes, resilient
-                architecture, and living traditions.</h2>
+            <h2 class="articlesTitle">From ancient desert towns to modern coastlines,
+                 Saudi Arabia is full of places worth the journey.</h2>
             <a href="landmarks.html" class="explore">
-                <span>Explore the collection</span>
+                <span>Start exploring</span>
                 <span>→</span>
             </a>
         </div>
@@ -87,31 +83,30 @@
             <div class="faqRight">
                 <ul>
                     <li>
-                        <details>
-                            <summary>How should I plan a heritage trip?</summary>
+                        <details name="faqdetails">
+                            <summary>How should I plan a trip?</summary>
                             <p class="answer">Begin with the region and season. Each listing includes cultural guidance,
                                 opening information, and a suggested visit length to help you plan thoughtfully.</p>
                         </details>
                     </li>
                     <li>
-                        <details>
+                        <details name="faqdetails">
                             <summary>Are the sites suitable for families?</summary>
                             <p class="answer">Most featured destinations welcome families and offer guided experiences.
                                 Accessibility details are included on individual destination pages.</p>
                         </details>
                     </li>
                     <li>
-                        <details>
+                        <details name="faqdetails">
                             <summary>Can I save places for later?</summary>
                             <p class="answer">Yes. Use the bookmark control on any card and find all saved places in your
                                 account wishlist.</p>
                         </details>
                     </li>
                     <li>
-                        <details>
-                            <summary>Is Arabic content available?</summary>
-                            <p class="answer">The interface is designed for both English and Arabic, with a language control
-                                in the footer.</p>
+                        <details name="faqdetails">
+                            <summary>How can I contact you?</summary>
+                            <p class="answer">Use the Contact page to send us your questions or suggestions.</p>
                         </details>
                     </li>
                 </ul>                
@@ -122,7 +117,7 @@
         <div class="footerTop">
             <div class="footerLeft">
                 <a href="index.html" class="logo">Turath</a>
-                <p>Discover the places that shaped the story of Saudi Arabia.</p>
+                <p>Your guide to the landmarks of Saudi Arabia.</p>
             </div>
             <div class="footerRight">
                 <div>
@@ -148,7 +143,7 @@
 
         <div class="footerBottom">
             <p>© 2026 Turath Guide</p>
-            <p>Photography on Unsplash</p>
+            <p>IT271 project</p>
             <div class="lang">
                 <button type="button" onclick="">English</button>
                 <button type="button" onclick="">العربية</button>
