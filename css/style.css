@@ -674,8 +674,12 @@ footer a:hover {
 
 /*gallery style starts here */
 .gallery-page {
+  width: 100%;
   max-width: 1000px;
-  margin: 0 auto 40px auto;
+  margin-top: 0;
+  margin-right: auto;
+  margin-bottom: 40px;
+  margin-left: auto;
   padding: 0 16px;
 }
 
