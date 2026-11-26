@@ -60,7 +60,7 @@ function prevSlide (){
 
 show(); 
 
-//recommendation page , images zoom
+// Recommendations page - Zoom Images
 
 const images = document.querySelectorAll(".Caard img");
 
@@ -74,9 +74,13 @@ images.forEach(function(image) {
         else {
             image.style.transform = "scale(1.5)";
         }
+
     };
+
 });
-// Landmark Articles page 
+
+
+// Landmark Articles page - Zoom Images
 
 const articleImages = document.querySelectorAll(".article img");
 
@@ -85,15 +89,10 @@ articleImages.forEach(function(image) {
     image.onclick = function() {
 
         if (image.style.transform === "scale(1.5)") {
-
             image.style.transform = "scale(1)";
-
         }
-
         else {
-
             image.style.transform = "scale(1.5)";
-
         }
 
     };
@@ -101,20 +100,23 @@ articleImages.forEach(function(image) {
 });
 
 
-const topBut = document.createElement("button");
+// Back to Top Button
 
-topBut.textContent = "Back to Top";
+if (document.querySelector(".article")) {
 
-document.body.appendChild(topBut);
+    const topBut = document.createElement("button");
 
-topBut.onclick = function() {
+    topBut.textContent = "Back to Top";
 
-    window.scrollTo({
+    document.body.appendChild(topBut);
 
-        top: 0,
+    topBut.onclick = function() {
 
-        behavior: "smooth"
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
 
-    });
+    };
 
 }
