@@ -58,7 +58,10 @@ function prevSlide (){
     show();
 }
 
-show(); 
+//show(); 
+if (document.getElementById("current")) {
+    show();
+}
 
 // Recommendations page - Zoom Images
 
