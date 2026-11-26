@@ -120,3 +120,68 @@ if (document.querySelector(".article")) {
     };
 
 }
+// --- Landmarks & Gallery Interactions ---
+
+// Highlight clicked landmark card
+var landmarkCards = document.querySelectorAll(".landmark-item");
+landmarkCards.forEach(function(card) {
+    card.onclick = function() {
+        landmarkCards.forEach(function(item) {
+            item.style.borderColor = "";
+        });
+        card.style.borderColor = "#9E5338";
+    };
+});
+
+// Filter gallery sections by landmark id
+function filterGallery(targetId, btnId) {
+    var sections = document.querySelectorAll(".gallery-group");
+    var buttons = document.querySelectorAll(".filter-btn");
+
+    sections.forEach(function(sec) {
+        if (targetId === "all" || sec.id === targetId) {
+            sec.style.display = "block";
+        } else {
+            sec.style.display = "none";
+        }
+    });
+
+    buttons.forEach(function(btn) {
+        btn.className = "filter-btn";
+    });
+
+    var activeBtn = document.getElementById(btnId);
+    if (activeBtn) {
+        activeBtn.className = "filter-btn active";
+    }
+}
+
+// Open image preview modal
+function openGalleryModal(img) {
+    var modal = document.getElementById("imageModal");
+    var modalImg = document.getElementById("modalImg");
+    var modalCaption = document.getElementById("modalCaption");
+
+    if (modal && modalImg && modalCaption) {
+        modal.style.display = "flex";
+        modalImg.src = img.src;
+        modalImg.alt = img.alt;
+        modalCaption.textContent = img.alt;
+    }
+}
+
+// Close image preview modal
+function closeGalleryModal() {
+    var modal = document.getElementById("imageModal");
+    if (modal) {
+        modal.style.display = "none";
+    }
+}
+
+// Apply filter if page opened with #section hash
+if (document.getElementById("btn-all")) {
+    var currentHash = window.location.hash.replace("#", "");
+    if (currentHash !== "") {
+        filterGallery(currentHash, "btn-" + currentHash);
+    }
+}
