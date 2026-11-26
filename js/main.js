@@ -59,3 +59,26 @@ function prevSlide (){
 }
 
 show(); 
+
+// js for recommendation page , images zoom
+
+const images = document.querySelectorAll(".Caard img");
+
+images.forEach(function(image) {
+
+    image.onclick = function() {
+
+        if (image.style.transform === "scale(1.5)") {
+            image.style.transform = "scale(1)";
+        } 
+        else {
+            image.style.transform = "scale(1.5)";
+        }
+    };
+});
+
+
+
+
+
+
