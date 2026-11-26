@@ -60,7 +60,7 @@ function prevSlide (){
 
 show(); 
 
-// js for recommendation page , images zoom
+//recommendation page , images zoom
 
 const images = document.querySelectorAll(".Caard img");
 
@@ -76,7 +76,32 @@ images.forEach(function(image) {
         }
     };
 });
+// landmark-articles page 
+const images = document.querySelectorAll(".article img");
+images.forEach(function(image) {
+image.onclick = function() {
 
+        if (image.style.transform === "scale(1.5)") {
+            image.style.transform = "scale(1)";
+        }
+        else {
+            image.style.transform = "scale(1.5)";
+        }  };});
+
+const topBut = document.createElement("button");
+
+topBut.textContent = "Back to Top";
+
+document.body.appendChild(topBut);
+
+topBut.onclick = function() {
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+};
 
 
 
