@@ -548,8 +548,21 @@ footer a:hover {
 .Caard a:hover {
   color: #9E5338;
   border-bottom: 1px solid #9E5338;
+  
 }
 
+.topBut {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #9E5338;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    z-index: 1000;
+}
 /*landmarks style starts here */
 
 
