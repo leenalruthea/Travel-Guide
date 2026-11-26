@@ -83,7 +83,7 @@ images.forEach(function(image) {
 });
 
 
-// Landmark Articles page - Zoom Images
+// Landmark Articles page 
 
 const articleImages = document.querySelectorAll(".article img");
 
@@ -103,13 +103,12 @@ articleImages.forEach(function(image) {
 });
 
 
-// Back to Top Button
-
 if (document.querySelector(".article")) {
 
     const topBut = document.createElement("button");
 
-    topBut.textContent = "Back to Top";
+ topBut.textContent = "Back to Top";
+topBut.className = "topBut";
 
     document.body.appendChild(topBut);
 
