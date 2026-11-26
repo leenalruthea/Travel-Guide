@@ -21,25 +21,35 @@
     </a>
 </header>
 
-<main style="max-width: 1000px; width: 100%; margin: 0 auto 40px auto; padding: 0 16px;">
+<main class="gallery-page">
     <div class="gallery-banner">
         <h2 class="gallery-title">Photo Gallery</h2>
         <p class="gallery-desc">Explore visual moments organized by landmark across Saudi Arabia.</p>
+    </div>
+
+    <div class="gallery-filter-bar">
+        <button type="button" class="filter-btn active" id="btn-all" onclick="filterGallery('all', 'btn-all')">All</button>
+        <button type="button" class="filter-btn" id="btn-shafii" onclick="filterGallery('shafii', 'btn-shafii')">Al-Shafi'i Mosque</button>
+        <button type="button" class="filter-btn" id="btn-boulevard" onclick="filterGallery('boulevard', 'btn-boulevard')">Riyadh Boulevard</button>
+        <button type="button" class="filter-btn" id="btn-prophet" onclick="filterGallery('prophet', 'btn-prophet')">Prophet's Mosque</button>
+        <button type="button" class="filter-btn" id="btn-alula" onclick="filterGallery('alula', 'btn-alula')">AlUla</button>
+        <button type="button" class="filter-btn" id="btn-diriyah" onclick="filterGallery('diriyah', 'btn-diriyah')">Diriyah</button>
+        <button type="button" class="filter-btn" id="btn-neom" onclick="filterGallery('neom', 'btn-neom')">NEOM</button>
     </div>
 
     <section id="shafii" class="gallery-group">
         <h3 class="gallery-group-title">Al-Shafi'i Mosque (Jeddah)</h3>
         <div class="gallery-grid">
             <div class="gallery-card">
-                <img src="images/shafii-facade.jpg" alt="Al-Shafi'i Mosque facade">
+                <img src="images/shafii-facade.jpg" alt="Al-Shafi'i Mosque facade" onclick="openGalleryModal(this)">
                 <p>Outer Facade</p>
             </div>
             <div class="gallery-card">
-                <img src="images/shafii-minaret.jpg" alt="Al-Shafi'i Mosque minaret">
+                <img src="images/shafii-minaret.jpg" alt="Al-Shafi'i Mosque minaret" onclick="openGalleryModal(this)">
                 <p>Historic Minaret</p>
             </div>
             <div class="gallery-card">
-                <img src="images/shafii-view.jpg" alt="Al-Shafi'i Mosque view">
+                <img src="images/shafii-view.jpg" alt="Al-Shafi'i Mosque view" onclick="openGalleryModal(this)">
                 <p>Landmark View</p>
             </div>
         </div>
@@ -49,15 +59,15 @@
         <h3 class="gallery-group-title">Riyadh Boulevard (Riyadh)</h3>
         <div class="gallery-grid">
             <div class="gallery-card">
-                <img src="images/boulevard-lights.jpg" alt="Riyadh Boulevard lights">
+                <img src="images/boulevard-lights.jpg" alt="Riyadh Boulevard lights" onclick="openGalleryModal(this)">
                 <p>Night Lights</p>
             </div>
             <div class="gallery-card">
-                <img src="images/boulevard-fountain.jpg" alt="Riyadh Boulevard fountain">
+                <img src="images/boulevard-fountain.jpg" alt="Riyadh Boulevard fountain" onclick="openGalleryModal(this)">
                 <p>Fountain Plaza</p>
             </div>
             <div class="gallery-card">
-                <img src="images/boulevard-stage.jpg" alt="Riyadh Boulevard stage">
+                <img src="images/boulevard-stage.jpg" alt="Riyadh Boulevard stage" onclick="openGalleryModal(this)">
                 <p>Stages & Attractions</p>
             </div>
         </div>
@@ -67,15 +77,15 @@
         <h3 class="gallery-group-title">The Prophet's Mosque (Al-Madinah)</h3>
         <div class="gallery-grid">
             <div class="gallery-card">
-                <img src="images/prophet-umbrellas.jpg" alt="The Prophet's Mosque umbrellas">
+                <img src="images/prophet-umbrellas.jpg" alt="The Prophet's Mosque umbrellas" onclick="openGalleryModal(this)">
                 <p>Plaza Umbrellas</p>
             </div>
             <div class="gallery-card">
-                <img src="images/prophet-dome.jpg" alt="The Prophet's Mosque dome">
+                <img src="images/prophet-dome.jpg" alt="The Prophet's Mosque dome" onclick="openGalleryModal(this)">
                 <p>Green Dome</p>
             </div>
             <div class="gallery-card">
-                <img src="images/prophet-night.jpg" alt="The Prophet's Mosque at night">
+                <img src="images/prophet-night.jpg" alt="The Prophet's Mosque at night" onclick="openGalleryModal(this)">
                 <p>Evening View</p>
             </div>
         </div>
@@ -85,15 +95,15 @@
         <h3 class="gallery-group-title">Mada'in Saleh (AlUla)</h3>
         <div class="gallery-grid">
             <div class="gallery-card">
-                <img src="images/alula-tombs.jpg" alt="Mada'in Saleh rock-cut tombs">
+                <img src="images/alula-tombs.jpg" alt="Mada'in Saleh rock-cut tombs" onclick="openGalleryModal(this)">
                 <p>Rock-Cut Tombs</p>
             </div>
             <div class="gallery-card">
-                <img src="images/alula-sunset.jpg" alt="AlUla sunset view">
+                <img src="images/alula-sunset.jpg" alt="AlUla sunset view" onclick="openGalleryModal(this)">
                 <p>Sunset in AlUla</p>
             </div>
             <div class="gallery-card">
-                <img src="images/alula-rocks.jpg" alt="AlUla rock formations">
+                <img src="images/alula-rocks.jpg" alt="AlUla rock formations" onclick="openGalleryModal(this)">
                 <p>Rock Formations</p>
             </div>
         </div>
@@ -103,15 +113,15 @@
         <h3 class="gallery-group-title">At-Turaif District (Diriyah)</h3>
         <div class="gallery-grid">
             <div class="gallery-card">
-                <img src="images/diriyah-mud.jpg" alt="At-Turaif Najdi mud architecture">
+                <img src="images/diriyah-mud.jpg" alt="At-Turaif Najdi mud architecture" onclick="openGalleryModal(this)">
                 <p>Najdi Architecture</p>
             </div>
             <div class="gallery-card">
-                <img src="images/diriyah-alley.jpg" alt="At-Turaif historic alley">
+                <img src="images/diriyah-alley.jpg" alt="At-Turaif historic alley" onclick="openGalleryModal(this)">
                 <p>Historic Alleys</p>
             </div>
             <div class="gallery-card">
-                <img src="images/diriyah-lights.jpg" alt="At-Turaif night lighting">
+                <img src="images/diriyah-lights.jpg" alt="At-Turaif night lighting" onclick="openGalleryModal(this)">
                 <p>Evening Lighting</p>
             </div>
         </div>
@@ -121,19 +131,27 @@
         <h3 class="gallery-group-title">NEOM Future Project (Tabuk)</h3>
         <div class="gallery-grid">
             <div class="gallery-card">
-                <img src="images/neom-coast.jpg" alt="NEOM coastline">
+                <img src="images/neom-coast.jpg" alt="NEOM coastline" onclick="openGalleryModal(this)">
                 <p>Coastal View</p>
             </div>
             <div class="gallery-card">
-                <img src="images/neom-future.jpg" alt="NEOM futuristic design">
+                <img src="images/neom-future.jpg" alt="NEOM futuristic design" onclick="openGalleryModal(this)">
                 <p>Future Design</p>
             </div>
             <div class="gallery-card">
-                <img src="images/neom-horizon.jpg" alt="NEOM horizon view">
+                <img src="images/neom-horizon.jpg" alt="NEOM horizon view" onclick="openGalleryModal(this)">
                 <p>Horizon Scenery</p>
             </div>
         </div>
     </section>
+
+    <div id="imageModal" class="gallery-modal">
+        <div class="gallery-modal-box">
+            <button type="button" class="gallery-modal-close" onclick="closeGalleryModal()">&times;</button>
+            <img id="modalImg" src="" alt="">
+            <p id="modalCaption"></p>
+        </div>
+    </div>
 </main>
 
 <footer>
@@ -173,5 +191,6 @@
     </div>
 </footer>
 
+<script src="js/main.js"></script>
 </body>
 </html>
