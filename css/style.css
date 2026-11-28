@@ -504,6 +504,28 @@ footer a:hover {
   bottom: 0;
 }
 
+.popup {
+  background-color: #FAF7F1;
+  max-width: 420px;
+  width: 90%;
+  padding: 25px;
+  border: none;
+  border-radius: 10px;
+}
+
+.logout {
+  color: #661100;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-family: "DM Sans", sans-serif;
+}
+
+.formError {
+  text-align: center;
+  color: #661100;
+}
+
 /*end account page styles*/
 
 
@@ -548,21 +570,8 @@ footer a:hover {
 .Caard a:hover {
   color: #9E5338;
   border-bottom: 1px solid #9E5338;
-  
 }
 
-.topBut {
-    position: fixed;
-    bottom: 25px;
-    right: 25px;
-    background-color: #9E5338;
-    color: white;
-    padding: 10px 20px;
-    border: none;
-    border-radius: 8px;
-    cursor: pointer;
-    z-index: 1000;
-}
 /*landmarks style starts here */
 
 
@@ -696,6 +705,19 @@ footer a:hover {
   max-width: 900px;
   text-align: center;
 }
+
+.topBut {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #9E5338;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    z-index: 1000;
+}
 /* landmarks style ends here */
 
 /*gallery style starts here */
@@ -774,6 +796,7 @@ footer a:hover {
   font-size: 13px;
   margin: 8px 6px;
 }
+
 .gallery-modal {
   display: none;
   position: fixed;
@@ -825,6 +848,7 @@ footer a:hover {
   color: #FFFFFF;
   cursor: pointer;
 }
+
 /*gallery style ends here */
 
 /* css of landmark article */
@@ -930,9 +954,11 @@ footer a:hover {
   }
 
 }
+
 .articles-page {
   display: block;
 }
+
 /* end of article landmark*/
 
 
