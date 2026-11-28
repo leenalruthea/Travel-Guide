@@ -1,8 +1,9 @@
 
+// --- Home & Account Interactions ---
 
 // Slider next/previous logic (wrap-around idea) adapted from W3Schools:
 // https://www.w3schools.com/howto/howto_js_slideshow.asp
-// Changes: slides are stored in an array of objects and the page text is updated from it. let currentIndex =0;
+// Changes: slides are stored in an array of objects and the page text is updated from it. 
 
 let currentIndex = 0;
 const slides = [
@@ -58,10 +59,35 @@ function prevSlide (){
     show();
 }
 
-if (document.getElementById("current")) {
+//show();
+if (document.getElementById("current")){
     show();
 }
 
+
+const signupPopup = document.getElementById("signupPopup");
+
+// The popup exists in the page only when the user is not registered
+if (signupPopup !== null ){
+        signupPopup.showModal();
+    }
+
+function accountPopup(event){
+    
+    if (signupPopup !== null ){
+        signupPopup.showModal();
+        event.preventDefault();
+    }
+    else {
+        return true;
+    }
+}
+
+function closeDialog() {
+    signupPopup.close();
+}
+
+// ---  End Home & Account Interactions ---
 
 // Recommendations page - Zoom Images
 
