@@ -3,7 +3,7 @@
 
 Turath is a web-based travel guide to the landmarks of Saudi Arabia. It helps visitors discover destinations and plan their trips in one organized place.
 
-Course project for **IT 271 – Web Project**, Qassim University, 481 .
+Course project for **IT 271 – Web Technology**, Qassim University, 481 .
 
 ## Team Members
 
