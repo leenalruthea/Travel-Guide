@@ -7,9 +7,9 @@ Course project for **IT 271 – Web Project**, Qassim University, 481 .
 
 ## Team Members
 
-| Name || Pages |
-|------||-------|
+| Name | Pages |
+|------|-------|
 | Leen Alruthea | Home, Account |
 | Razan Alharbi | Contact, Landmark Gallery |
-| Wajd alharbi | Landmarks, Landmark Events |
+| Wajd Alharbi | Landmarks, Landmark Events |
 | Amnah Mohammed | Recommendations, Landmark Articles |
