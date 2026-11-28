@@ -15,6 +15,8 @@
     $password = $_POST["password"] ?? "";
     $confirmpassword = $_POST["confirmpassword"] ?? "";
     $region = $_POST["region"] ?? "";
+    $interests = $_POST["interests"] ?? [];
+
     $error ="";
     
         // Run the validation only when the form was submitted
@@ -38,13 +40,18 @@
             elseif ( $password !== $confirmpassword ){
                 $error = "confirmed password must match password";
             } 
-            
+
+            elseif (empty($interests)) {
+                $error = "Error: Please select at least one interest!";
+            }
+
             else {
                 // All checks passed: store the user's data in the session 
                 $_SESSION['hasAccount'] = true;
                 $_SESSION['username'] = $username;
                 $_SESSION['email'] = $email;
                 $_SESSION['region'] = $region;
+                $_SESSION['interests'] = $interests;
             }
         
        }
@@ -52,6 +59,7 @@
         $displayName = $_SESSION['username'] ?? "Guest";
         $displayEmail = $_SESSION['email'] ?? "";
         $displayRegion = $_SESSION['region'] ?? ""; 
+        $displayInterests = $_SESSION['interests'] ?? [];
 ?>
 
 <!DOCTYPE html>
@@ -61,7 +69,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Account | Saudi Travel Guide</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=3">
     <!-- External Google Font (Playfair, DM Sans) -->
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
     <script src="main.js" defer></script>
@@ -91,9 +99,10 @@
     <section class="account">
         <?php if (!isset($_SESSION['hasAccount']) ) { ?>
         <dialog class="popup" id="signupPopup">
-            <button type="button" onclick="closeDialog()">×</button>
+            <button type="button" onclick="closeDialog()" class="closePopup">×</button>
             <form action="account.php" method="post">
                 <table>
+                    <lablel class="formLabel">Create your account</label>
                     <tr>
                         <td><label for="username">Enter your name: </label></td>
                         <td><input type="text" id="username" name="username" required></td>
@@ -113,12 +122,33 @@
                     <tr>
                         <td><label for="region">Home region: </label></td>
                         <td><select id="region" name="region">
-                            <option value="Arras">Arras</option>
                             <option value="Riyadh">Riyadh</option>
-                            <option value="AlUla">AlUla</option>
                             <option value="Makkah">Makkah</option>
-                            <option value="Jeddah">Jeddah</option>
+                            <option value="Madinah">Madinah</option>
+                            <option value="Al-Qassim">Al-Qassim</option>
+                            <option value="Eastern Province">Eastern Province</option>
+                            <option value="Asir">Asir</option>
+                            <option value="Tabuk">Tabuk</option>
+                            <option value="Hail">Hail</option>
+                            <option value="Northern Borders">Northern Borders</option>
+                            <option value="Jazan">Jazan</option>
+                            <option value="Najran">Najran</option>
+                            <option value="Al Bahah">Al Bahah</option>
+                            <option value="Al Jawf">Al Jawf</option>
                         </select></td>
+                    </tr>
+                    <tr>
+                        <td><label>Interests:</label></td>
+                        <td>
+                            <div class="interestGroup">
+                                <label><input type="checkbox" name="interests[]" value="History"> History</label>
+                                <label><input type="checkbox" name="interests[]" value="Nature"> Nature</label>
+                                <label><input type="checkbox" name="interests[]" value="Food"> Food</label>
+                                <label><input type="checkbox" name="interests[]" value="Adventure"> Adventure</label>
+                                <label><input type="checkbox" name="interests[]" value="Art"> Art</label>
+                                <label><input type="checkbox" name="interests[]" value="Culture"> Culture</label>
+                            </div>
+                        </td>
                     </tr>
                     <tr>
                         <td><input type="submit" value="Submit"></td>
@@ -133,34 +163,23 @@
             <h1 class="name">Welcome back, <span id="name"><?php echo $displayName; ?></span></h1>
        </div> 
        <div class="accountBottom">
-            <div class="accountLeft">
-                <div class="profileInfo">
-                    <p class="t1">Email: </p>
-                    <p id="userEmail"> <?php echo $displayEmail ?></p>
-                    <p class="t1">Home Region: </p>
-                    <p id="userRegion"><?php echo $displayRegion ?></p>
-                    <p class="t1">Interests: </p>
-                    <p id="userInterests"></p>
-                    <form action="account.php" method="post">
-                        <button type="submit" name="logout" class="logout"> Log out </button>
-                    </form>
-                </div>
-            </div>
-            <div class="accountRight">
-                <div class="wishlist">
-                    <p class="t1">Your Collection</p>
-                    <div class="wishlistHeader">
-                        <h2 class="wishlistTitle">Wishlists</h2>
-                        <a href="landmarks.html" class="edit">Explore more → </a>
-                    </div>
-                    <div id="wishlistGrid" class="wishlistGrid">
-                        <div class="wishlistCard">
-                            <img src="#" alt="pic">
-                            <h4 class="wtitle">alula</h4>
-                        </div>
-                    </div>
-                </div>
-            </div>
+            <div class="profileInfo">
+                <p class="t1">Email: </p>
+                <p id="userEmail"> <?php echo $displayEmail ?></p>
+                <p class="t1">Home Region: </p>
+                <p id="userRegion"><?php echo $displayRegion ?></p>
+                <p class="t1">Interests: </p>
+                <p id="userInterests"><?php echo implode(", ", $displayInterests); ?></p>
+                <form action="account.php" method="post" class="logoutForm" >
+                    <button type="submit" name="logout" class="logout"> Log out </button>
+                </form>
+            </div>    
+       </div>
+            
+
+       <div class="nextTrip">
+            <h2 class="nextTripTitle">Planning a trip in <span id="region"><?php echo $displayRegion ?></span>?</h2>
+            <a href="landmarks.html" class="exploreBtn">Explore landmarks → </a>
        </div>
     </section>
     <footer>
