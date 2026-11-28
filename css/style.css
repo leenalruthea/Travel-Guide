@@ -971,7 +971,7 @@ footer a:hover {
   gap: 16px;
   counter-reset: card;
 }
-
+/*Used the help of AI to arrange the images */
 .events figure:nth-child(4n + 1) {
   grid-column: span 7;
 }
@@ -1021,25 +1021,6 @@ figcaption {
   color: rgb(255, 255, 255);
 }
 
-.cardButton {
-  position: absolute;
-  right: 20px;
-  top: 20px;
-  width: 30px;
-  height: 31px;
-  border-radius: 50%;
-  padding: 0;
-  background-color: transparent;
-  color: white;
-  justify-content: center;
-  display: flex;
-}
-
-.cardButton:hover {
-  background-color: brown;
-  color: white;
-
-}
 
 .list {
   grid-column: 2px;
@@ -1060,7 +1041,6 @@ figcaption {
   font-size: 13px;
   color: rgb(0, 0, 0);
   border-bottom: 2px solid transparent;
-  cursor: pointer;
   transition: color 0.2s, border-color 0.2s;
 }
 
