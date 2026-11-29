@@ -213,3 +213,53 @@ if (document.getElementById("btn-all")) {
         filterGallery(currentHash, "btn-" + currentHash);
     }
 }
+
+//A thank you mesage show up when submiting the contact form
+
+const subbutton = document.querySelector(".submitButton");
+const message = document.getElementById("whensub");
+const theform = document.querySelector(".contactForm")
+
+
+theform.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+   message.style.display = "block";
+    theform.reset();
+    }
+);
+
+//Source https://www.w3schools.com/howto/howto_js_scroll_to_top.asp
+//A back to the top button to go bvack up in the event page
+let backupbutton = document.getElementById("backup");
+window.onscroll = function() {
+scrollFunction()
+};
+
+
+function scrollFunction() {
+  if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+    backupbutton.style.display = "block";
+  } else {
+    backupbutton.style.display = "none";
+  }
+} 
+
+function topFunction() {
+  document.documentElement.scrollTop = 0;
+}
+
+
+const images = document.querySelectorAll(".cardImg");
+
+
+function showstatus() {
+
+ for (i = 0; i< images.length; i++) {
+  
+ }
+}
+
+
+
+
