@@ -1117,6 +1117,17 @@ h1 {
   font-family: "Playfair Display", serif;
 }
 
+#backup {
+
+    border-radius: 1px;
+    background-color: transparent;
+    width: 100%;
+    height: 60px;
+    color:rgb(155, 54, 54);
+    border-color: rgb(155, 54, 54);
+    border-style:solid;
+}
+
 
 /*LandMark Event Layout end here */
 /* Contact Section Layout */
