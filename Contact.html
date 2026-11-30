@@ -1,13 +1,12 @@
 <!DOCTYPE html>
 <html>
     <head>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="contact.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-        
     </head>
 
     <body>
-    <header>
+     <header>
         <a href="" class="logo">Turath</a>
         <nav class="navLinks">
             <a href="index.html" class="active">Home</a>
@@ -52,23 +51,25 @@
       </li>
     </ul>
     </div>
-    <form class="contactForm">
+    <form class="contactForm" >
       
       <label for="name">Your Name: </label> <br>
 
       <input type="text" id="name" required class="input" placeholder="Full Name"> <br>
-      <label for="email" id="email"   required>Email Address: </label> <br>
+      <label for="email"   >Email Address: </label> <br>
       <input type="email" id="email" class="input" required placeholder="Email Address">
       <br> 
       <label for="message">Your Message: </label> <br> <br>
       <textarea id="message" placeholder="Your Message" required class="input"></textarea> <br>
-      <button type="submit" class="submitButton">Submit -> </button>
+      <button type="submit" class="submitButton" onclick="">Submit -> </button>
+
+      <p id="whensub" style="display: none; ">Your message was sent! thank you for contacting us</p>
     </form>
   </div>
 </section>
 </form>
-<script src="js/main.js"></script>
-    <footer>
+
+<footer>
         <div class="footerTop">
             <div class="footerLeft">
                 <a href="" class="logo">Turath</a>
@@ -105,5 +106,7 @@
             </div>
         </div>
     </footer>
+
+    <script src="js/main.js"></script>
     </body>
 </html>
