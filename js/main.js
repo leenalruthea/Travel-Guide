@@ -89,7 +89,7 @@ function closeDialog() {
 
 // ---  End Home & Account Interactions ---
 
-// Recommendations page - Zoom Images
+// Recommendations page 
 
 const images = document.querySelectorAll(".Caard img");
 
