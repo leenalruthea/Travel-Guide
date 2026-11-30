@@ -250,12 +250,12 @@ function topFunction() {
 }
 
 
-const images = document.querySelectorAll(".cardImg");
+const pics = document.querySelectorAll(".cardImg");
 
 
 function showstatus() {
 
- for (i = 0; i< images.length; i++) {
+ for (i = 0; i< pics.length; i++) {
   
  }
 }
