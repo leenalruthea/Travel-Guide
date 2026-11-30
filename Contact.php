@@ -1,7 +1,52 @@
+<?php
+$name = $email = $message = "";
+$nameError = $emailError = $messageError = "";
+$success = false;
+
+function test_input(string $data) {
+  $data = trim($data);
+  $data = stripslashes($data);
+  $data = htmlspecialchars($data);
+  return $data;
+}
+//Form Validation 
+//with the help of w3school
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    if (empty($_POST["name"])) {
+        $nameError = "Name is required";
+    } else {
+        $name = test_input($_POST["name"]);
+    }
+
+    if (empty($_POST["email"])) {
+        $emailError = "Email is required";
+    } elseif (!filter_var(trim($_POST["email"]), FILTER_VALIDATE_EMAIL)) {
+        $emailError = "Invalid email format";
+    } else {
+        $email = test_input($_POST["email"]);
+    }
+
+    if (empty($_POST["message"])) {
+        $messageError = "Message is required";
+    } else {
+        $message = test_input($_POST["message"]);
+    }
+
+    if ($nameError === "" && $emailError === "" && $messageError === "") {
+
+        $success = true;
+        $name = $email = $message = "";
+    }
+}
+?>
+
+
+
+
 <!DOCTYPE html>
 <html>
     <head>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="contact.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     </head>
 
@@ -12,7 +57,7 @@
             <a href="index.html" class="active">Home</a>
             <a href="landmarks.html">Landmark</a>
             <a href="recommendations.html">Recommendations</a>
-            <a href="Contact.html">Contact</a>
+            <a href="Contact.php">Contact</a>
         </nav>
         <a href="account.html" class="navAccount">
             <img src="images/account-icon.svg" alt="account icon" class="accountIcon">
@@ -40,7 +85,7 @@
 <hr>
         <li class="contactInfo">
         <i class="fa-regular fa-envelope"></i>
-        <p>+996 5012345678</p>
+        <p>+966 5012345678</p>
       </li>
 <hr>
          <li class="contactInfo">
@@ -51,23 +96,31 @@
       </li>
     </ul>
     </div>
-    <form class="contactForm" >
+    <form class="contactForm" action="contact.php" method="post" >
       
-      <label for="name">Your Name: </label> <br>
+      <label for="name">Your Name: </label> 
+      <br>
+      <input type="text" id="name" required class="input" placeholder="Full Name" name="name">
+      <span class="error"> <?php echo $nameError; ?> </span>
+       <br>
 
-      <input type="text" id="name" required class="input" placeholder="Full Name"> <br>
-      <label for="email"   >Email Address: </label> <br>
-      <input type="email" id="email" class="input" required placeholder="Email Address">
+      <label for="email">Email Address: </label> 
+      <br>
+      <input type="email" id="email" class="input" required placeholder="Email Address" name="email">
+      <span class="error"> <?php echo $emailError; ?> </span>
       <br> 
-      <label for="message">Your Message: </label> <br> <br>
-      <textarea id="message" placeholder="Your Message" required class="input"></textarea> <br>
-      <button type="submit" class="submitButton" onclick="">Submit -> </button>
+      <label for="message">Your Message: </label>
+       <br> <br>
+      <textarea id="message" placeholder="Your Message" required class="input" name="message"></textarea> 
+      <span class="error"> <?php echo $messageError; ?> </span>
+      <br>
+      <button type="submit" class="submitButton" name="submit">Submit -> </button>
 
       <p id="whensub" style="display: none; ">Your message was sent! thank you for contacting us</p>
     </form>
   </div>
 </section>
-</form>
+
 
 <footer>
         <div class="footerTop">
@@ -89,7 +142,7 @@
                     <h4 class="ftitle">Plan</h4>
                     <ul>
                         <li><a href="recommendations.html">Recommendations</a></li>
-                        <li><a href="Contact.html">Contact Us</a></li>
+                        <li><a href="Contact.php">Contact Us</a></li>
                         <li><a href="account.html">Your Account</a></li>
                     </ul>
                 </div>
@@ -107,6 +160,6 @@
         </div>
     </footer>
 
-    <script src="js/main.js"></script>
+    
     </body>
 </html>
