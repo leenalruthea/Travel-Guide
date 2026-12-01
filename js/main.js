@@ -266,7 +266,7 @@ function topFunction() {
 
 const pics  = document.querySelectorAll(".cardImg");
 
-}
+
 //A code to show the status of the event
 const today = new Date();
 
