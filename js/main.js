@@ -21,7 +21,7 @@ const slides = [
         },
         {
             location: "Riyadh",
-            description: "an entertainment district in Riyadh and one of the main venues of Riyadh Season, it hosted Boulevard World, with areas themed after different countries.",
+            description: "Riyadh Boulevard is an entertainment district in Riyadh and one of the main venues of Riyadh Season, it hosted Boulevard World, with areas themed after different countries.",
             image: "images/Boulevard_World_in_Riyadh_(2023).jpg",
             link: "gallery.html#boulevard"
         },
