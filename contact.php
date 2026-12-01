@@ -145,8 +145,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                     <h4 class="ftitle">Plan</h4>
                     <ul>
                         <li><a href="recommendations.html">Recommendations</a></li>
-                        <li><a href="Contact.html">Contact Us</a></li>
-                        <li><a href="account.html">Your Account</a></li>
+                        <li><a href="contact.php">Contact Us</a></li>
+                        <li><a href="account.php">Your Account</a></li>
                     </ul>
                 </div>
 
