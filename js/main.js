@@ -20,16 +20,16 @@ const slides = [
             link: "gallery.html#diriyah"
         },
         {
-            location: "NEOM",
-            description: "The world's largest oasis, with more than 2.5 million date palms, springs, and canals that have watered its gardens for centuries.",
-            image: "images/PalmsVillageinAlAhsa.webp",
-            link: "gallery.html#neom"
+            location: "Riyadh",
+            description: "an entertainment district in Riyadh and one of the main venues of Riyadh Season, it hosted Boulevard World, with areas themed after different countries.",
+            image: "images/Boulevard_World_in_Riyadh_(2023).jpg",
+            link: "gallery.html#boulevard"
         },
         {
-            location: "Red Sea",
-            description: "Shebara Resort is located on an island in the Red Sea. It features overwater villas surrounded by the sea, with a distinctive design inspired by the surrounding natural environment.",
-            image: "images/shebara.jpg",
-            link: "landmark-articles.html#shebara"
+            location: "Al Madinah",
+            description: "Built by the Prophet Muhammad ﷺ in Madinah after his migration. Today, pilgrims come to pray in his mosque, visit the Rawdah.",
+            image: "images/almasjid-alnabawi.jpg",
+            link: "gallery.html#prophet"
         }
     ];
 
