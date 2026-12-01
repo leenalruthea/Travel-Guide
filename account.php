@@ -76,7 +76,7 @@
 </head>
 
 <body>
-    <header>
+     <header>
         <a href="index.html" class="logo">Turath</a>
         <nav class="navLinks">
             <a href="index.html">Home</a>
