@@ -10,7 +10,7 @@ Course project for **IT 271 – Web Technology**, Qassim University, 481 .
 | Name | Pages |
 |------|-------|
 | Leen Alruthea | Home, Account |
-| Razan Alharbi | Contact, Landmark Gallery |
+| Razan Alharbi | Contact, Landmark Events |
 | Wajd Alharbi | Recommendations, Landmark Articles |
-| Amnah Mohammed | Landmarks, Landmark Events |
+| Amnah Mohammed | Landmarks, Landmark Gallery |
 
