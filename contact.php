@@ -57,7 +57,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             <a href="index.html" class="active">Home</a>
             <a href="landmarks.html">Landmark</a>
             <a href="recommendations.html">Recommendations</a>
-            <a href="Contact.php">Contact</a>
+            <a href="contact.php">Contact</a>
         </nav>
         <a href="account.html" class="navAccount">
             <img src="images/account-icon.svg" alt="account icon" class="accountIcon">
