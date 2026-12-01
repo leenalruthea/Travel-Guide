@@ -47,6 +47,7 @@ header {
   padding: 5px;
   justify-content: left;
   background-color: #FBF6F1;
+  z-index: 3;
 }
 
 .dropdownheader:hover .dropdown {
