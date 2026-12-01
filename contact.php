@@ -16,11 +16,10 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         $nameError = "Name is required";
     } else {
         $name = test_input($_POST["name"]);
-          if (!preg_match("/^[a-zA-Z-' ]*$/",$name)) {
-            $nameError = "Name must only contain letters"
-    } else {
-    $name = test_input($_POST["name"]);
-}
+        if (!preg_match("/^[a-zA-Z-' ]*$/", $name)) {
+            $nameError = "Name must be letters";
+        }
+    }
 
     if (empty($_POST["email"])) {
         $emailError = "Email is required";
