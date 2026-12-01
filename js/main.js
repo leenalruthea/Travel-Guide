@@ -10,22 +10,26 @@ const slides = [
         {
             location: "AlUla",
             description: "Home to Hegra, Saudi Arabia's first UNESCO World Heritage site. Its rock-cut tombs, carved by the Nabataeans, once stood along the ancient caravan routes.",
-            image: "images/alula-sunset.jpg"
+            image: "images/alula-sunset.jpg",
+            link: "gallery.html#alula"
         },
         {
             location: "Diriyah",
             description: "At-Turaif was the first capital of the Saudi state. Its mudbrick palaces and narrow lanes show the Najdi style of building.",
-            image: "images/diriyah-lights.jpg"
+            image: "images/diriyah-lights.jpg",
+            link: "gallery.html#diriyah"
         },
         {
-            location: "Al Ahsa",
+            location: "NEOM",
             description: "The world's largest oasis, with more than 2.5 million date palms, springs, and canals that have watered its gardens for centuries.",
-            image: "images/PalmsVillageinAlAhsa.webp"
+            image: "images/PalmsVillageinAlAhsa.webp",
+            link: "gallery.html#neom"
         },
         {
             location: "Red Sea",
-            description: "Discover Shebara, Red Sea retreat known for its distinctive architecture, overwater villas, and beachfront stays, blending luxury with the natural beauty of the coast.",
-            image: "images/shebara.jpg"
+            description: "Shebara Resort is located on an island in the Red Sea. It features overwater villas surrounded by the sea, with a distinctive design inspired by the surrounding natural environment.",
+            image: "images/shebara.jpg",
+            link: "landmark-articles.html#shebara"
         }
     ];
 
@@ -38,11 +42,14 @@ function show(){
     const description = document.getElementsByClassName("description");
     const mapCity = document.getElementsByClassName("mapCity");
     const image = document.getElementById("homeImg");
+    const link = document.getElementById("discoverLink");
 
     hlocation[0].textContent = currentSlide.location;
     mapCity[0].textContent = currentSlide.location;
     description[0].textContent = currentSlide.description;
     image.src = currentSlide.image;
+    image.alt = currentSlide.location;
+    link.href = currentSlide.link;
 
     current.textContent = currentIndex + 1;
     total.textContent = slides.length;
