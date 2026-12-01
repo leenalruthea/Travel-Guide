@@ -77,9 +77,9 @@
 
 <body>
     <header>
-        <a href="index.html" ><img src="images/logo.svg" alt="Turath" class="logo"></a>
+        <a href="index.html" class="logo">Turath</a>
         <nav class="navLinks">
-            <a href="index.html" class="active">Home</a>
+            <a href="index.html">Home</a>
             <div class="dropdownheader">
                 <a href="landmarks.html">Landmark</a>
                 <ul class="dropdown">
@@ -89,9 +89,9 @@
                 </ul>
             </div>
             <a href="recommendations.html">Recommendations</a>
-            <a href="contact.php">Contact</a>
+            <a href="Contact.html">Contact</a>
         </nav>
-        <a href="account.php" class="navAccount" >
+        <a href="account.php" class="navAccount accountActive" onclick="accountPopup(event)">
             <img src="images/account-icon.svg" alt="account icon" class="accountIcon">
             <span>Account</span>
         </a>
