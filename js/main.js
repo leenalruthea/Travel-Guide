@@ -273,3 +273,20 @@ function showstatus() {
   
  }
 }
+//A code to show the status of the event
+const today = new Date();
+
+document.querySelectorAll(".events figure").forEach((card) => {
+    const start = new Date(card.dataset.start);
+    const end = new Date(card.dataset.end);
+    let status = "Upcoming";
+    if (today > end) status = "Ended"; 
+
+    else if (today >= start) status = "Ongoing"; 
+
+
+const badge = document.createElement("span");
+badge.className = "badge";
+badge.textContent = status;
+card.appendChild(badge);
+});
