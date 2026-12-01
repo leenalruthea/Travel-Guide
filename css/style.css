@@ -635,6 +635,28 @@ footer a:hover {
 }
 
 /*landmarks style starts here */
+.landmarks-nav-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin: 20px auto 30px;
+  flex-wrap: wrap;
+}
+
+.nav-pill-btn {
+  display: inline-block;
+  padding: 10px 22px;
+  background-color: #9E5338;
+  color: #FFFFFF;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+.nav-pill-btn:hover {
+  background-color: #7D3F29;
+}
 
 
 .landmark-item {
