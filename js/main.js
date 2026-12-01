@@ -9,19 +9,23 @@ let currentIndex = 0;
 const slides = [
         {
             location: "AlUla",
-            description: "alula description"
+            description: "Home to Hegra, Saudi Arabia's first UNESCO World Heritage site. Its rock-cut tombs, carved by the Nabataeans, once stood along the ancient caravan routes.",
+            image: "images/alula.jpg"
         },
         {
             location: "Diriyah",
-            description: "Diriyah description"
+            description: "At-Turaif was the first capital of the Saudi state. Its mudbrick palaces and narrow lanes show the Najdi style of building.",
+            image: "images/diriyah.jpg"
         },
         {
             location: "Al Ahsa",
-            description: "Al Ahsa description"
+            description: "The world's largest oasis, with more than 2.5 million date palms, springs, and canals that have watered its gardens for centuries.",
+            image: "images/PalmsVillageinAlAhsa.webp"
         },
         {
-            location: "Riyadh",
-            description: "Riyadh description"
+            location: "Red Sea",
+            description: "Discover Shebara, Red Sea retreat known for its distinctive architecture, overwater villas, and beachfront stays, blending luxury with the natural beauty of the coast.",
+            image: "images/shebara.jpg"
         }
     ];
 
@@ -33,9 +37,12 @@ function show(){
     const hlocation = document.getElementsByClassName("location");
     const description = document.getElementsByClassName("description");
     const mapCity = document.getElementsByClassName("mapCity");
+    const image = document.getElementById("homeImg");
+
     hlocation[0].textContent = currentSlide.location;
     mapCity[0].textContent = currentSlide.location;
     description[0].textContent = currentSlide.description;
+    image.src = currentSlide.image;
 
     current.textContent = currentIndex + 1;
     total.textContent = slides.length;
@@ -250,16 +257,12 @@ function topFunction() {
 }
 
 
-const pics = document.querySelectorAll(".cardImg");
+const pics  = document.querySelectorAll(".cardImg");
 
 
 function showstatus() {
 
- for (i = 0; i< pics.length; i++) {
+ for (i = 0; i< pics .length; i++) {
   
  }
 }
-
-
-
-
