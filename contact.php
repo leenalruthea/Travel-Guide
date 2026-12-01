@@ -122,19 +122,19 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 </section>
 
 
-<footer>
+   <footer>
         <div class="footerTop">
             <div class="footerLeft">
-                <a href="" class="logo">Turath</a>
-                <p>Discover the places that shaped the story of Saudi Arabia.</p>
+                <a href="index.html" ><img src="images/white-logo.svg" alt="Turath" class="logo"></a>
+                <p>Your guide to the landmarks of Saudi Arabia.</p>
             </div>
             <div class="footerRight">
                 <div>
                     <h4 class="ftitle">Explore</h4>
                     <ul>
                         <li><a href="landmarks.html">Landmark</a></li>
-                        <li><a href="#">Events</a></li>
-                        <li><a href="#">Gallery</a></li>
+                        <li><a href="landmarkevent.html">Events</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
                     </ul>
                 </div>
 
@@ -142,7 +142,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                     <h4 class="ftitle">Plan</h4>
                     <ul>
                         <li><a href="recommendations.html">Recommendations</a></li>
-                        <li><a href="Contact.php">Contact Us</a></li>
+                        <li><a href="Contact.html">Contact Us</a></li>
                         <li><a href="account.html">Your Account</a></li>
                     </ul>
                 </div>
@@ -152,11 +152,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
         <div class="footerBottom">
             <p>© 2026 Turath Guide</p>
-            <p>Photography on Unsplash</p>
-            <div class="lang">
-                <button type="button" onclick="">English</button>
-                <button type="button" onclick="">العربية</button>
-            </div>
+            <p>IT271 project</p>
         </div>
     </footer>
 
