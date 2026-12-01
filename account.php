@@ -69,15 +69,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Account | Saudi Travel Guide</title>
-    <link rel="stylesheet" href="css/style.css?v=3">
+    <link rel="stylesheet" href="css/style.css">
     <!-- External Google Font (Playfair, DM Sans) -->
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
-    <script src="main.js" defer></script>
+    <script src="js/main.js" defer></script>
 </head>
 
 <body>
-     <header>
-        <a href="index.html" class="logo">Turath</a>
+    <header>
+        <a href="index.html" ><img src="images/logo.svg" alt="Turath" class="logo"></a>
         <nav class="navLinks">
             <a href="index.html">Home</a>
             <div class="dropdownheader">
@@ -89,7 +89,7 @@
                 </ul>
             </div>
             <a href="recommendations.html">Recommendations</a>
-            <a href="contact.php">Contact</a>
+            <a href="Contact.html">Contact</a>
         </nav>
         <a href="account.php" class="navAccount accountActive" onclick="accountPopup(event)">
             <img src="images/account-icon.svg" alt="account icon" class="accountIcon">
@@ -102,7 +102,7 @@
             <button type="button" onclick="closeDialog()" class="closePopup">×</button>
             <form action="account.php" method="post">
                 <table>
-                    <lablel class="formLabel">Create your account</label>
+                    <h2 class="formLabel">Create your account</h2>
                     <tr>
                         <td><label for="username">Enter your name: </label></td>
                         <td><input type="text" id="username" name="username" required></td>
@@ -121,7 +121,7 @@
                     </tr>
                     <tr>
                         <td><label for="region">Home region: </label></td>
-                        <td><select id="region" name="region">
+                        <td><select name="region">
                             <option value="Riyadh">Riyadh</option>
                             <option value="Makkah">Makkah</option>
                             <option value="Madinah">Madinah</option>
@@ -185,7 +185,7 @@
     <footer>
         <div class="footerTop">
             <div class="footerLeft">
-                <a href="index.html" class="logo">Turath</a>
+                <a href="index.html" ><img src="images/white-logo.svg" alt="Turath" class="logo"></a>
                 <p>Your guide to the landmarks of Saudi Arabia.</p>
             </div>
             <div class="footerRight">
@@ -197,7 +197,6 @@
                         <li><a href="gallery.html">Gallery</a></li>
                     </ul>
                 </div>
-
                 <div>
                     <h4 class="ftitle">Plan</h4>
                     <ul>
@@ -206,17 +205,12 @@
                         <li><a href="account.php">Your Account</a></li>
                     </ul>
                 </div>
-
             </div>
         </div>
 
         <div class="footerBottom">
             <p>© 2026 Turath Guide</p>
             <p>IT271 project</p>
-            <div class="lang">
-                <button type="button" onclick="">English</button>
-                <button type="button" onclick="">العربية</button>
-            </div>
         </div>
     </footer>
 </body>
