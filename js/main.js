@@ -10,12 +10,12 @@ const slides = [
         {
             location: "AlUla",
             description: "Home to Hegra, Saudi Arabia's first UNESCO World Heritage site. Its rock-cut tombs, carved by the Nabataeans, once stood along the ancient caravan routes.",
-            image: "images/alula.jpg"
+            image: "images/alula-sunset.jpg"
         },
         {
             location: "Diriyah",
             description: "At-Turaif was the first capital of the Saudi state. Its mudbrick palaces and narrow lanes show the Najdi style of building.",
-            image: "images/diriyah.jpg"
+            image: "images/diriyah-lights.jpg"
         },
         {
             location: "Al Ahsa",
