@@ -232,17 +232,18 @@ if (document.getElementById("btn-all")) {
 
 const subbutton = document.querySelector(".submitButton");
 const message = document.getElementById("whensub");
-const theform = document.querySelector(".contactForm")
+const theform = document.querySelector(".contactForm");
 
+if (theform) {
 
-theform.addEventListener("submit", function (event) {
-    event.preventDefault();
+    theform.addEventListener("submit", function (event) {
+        event.preventDefault();
 
-   message.style.display = "block";
-    theform.reset();
-    }
-);
+        message.style.display = "block";
+        theform.reset();
+    });
 
+}
 //Source https://www.w3schools.com/howto/howto_js_scroll_to_top.asp
 //A back to the top button to go bvack up in the event page
 let backupbutton = document.getElementById("backup");
