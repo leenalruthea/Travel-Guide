@@ -296,6 +296,12 @@ function showArticle(id) {
 
 }
 
+const articleId = window.location.hash.replace("#", "");
+
+if (articleId) {
+    showArticle(articleId);
+}
+
 
 
 
