@@ -89,7 +89,7 @@
                 </ul>
             </div>
             <a href="recommendations.html">Recommendations</a>
-            <a href="Contact.html">Contact</a>
+            <a href="contact.php">Contact</a>
         </nav>
         <a href="account.php" class="navAccount accountActive" onclick="accountPopup(event)">
             <img src="images/account-icon.svg" alt="account icon" class="accountIcon">
@@ -201,7 +201,7 @@
                     <h4 class="ftitle">Plan</h4>
                     <ul>
                         <li><a href="recommendations.html">Recommendations</a></li>
-                        <li><a href="Contact.html">Contact Us</a></li>
+                        <li><a href="contact.php">Contact Us</a></li>
                         <li><a href="account.php">Your Account</a></li>
                     </ul>
                 </div>
