@@ -1071,6 +1071,16 @@ footer a:hover {
 .article img:hover {
     transform: scale(1.05);
 }
+.article img {
+    width: 100%;
+    max-width: 650px;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    margin: auto;
+}
+
+
 /* end of article landmark*/
 
 
