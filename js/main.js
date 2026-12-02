@@ -284,3 +284,21 @@ badge.className = "badge";
 badge.textContent = status;
 card.appendChild(badge);
 });
+
+function showArticle(id) {
+
+    document.getElementById("farasan").style.display = "none";
+    document.getElementById("desertrock").style.display = "none";
+    document.getElementById("nujuma").style.display = "none";
+    document.getElementById("shebara").style.display = "none";
+
+    document.getElementById(id).style.display = "block";
+
+}
+
+
+
+
+
+
+
