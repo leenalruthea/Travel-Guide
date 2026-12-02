@@ -1063,6 +1063,14 @@ footer a:hover {
 .articleButtons button:hover {
     background-color: #9E5338;
 }
+
+.article img {
+    transition: transform 0.3s ease;
+}
+
+.article img:hover {
+    transform: scale(1.05);
+}
 /* end of article landmark*/
 
 
