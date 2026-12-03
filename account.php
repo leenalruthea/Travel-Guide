@@ -21,7 +21,7 @@
 
     $error ="";
         // Run the validation only when the form was submitted
-        if ((isset($_POST['register']))){ 
+        if (isset($_POST['register'])){ 
             if( $username === "" ) {
                 $error ="Error: Name is required!";
             } 
@@ -30,16 +30,20 @@
                 $error ="Error: email is required!";
             }
 
+            elseif (filter_var($email, FILTER_VALIDATE_EMAIL) === false) {
+                $error = "Error: please enter a valid email address";
+            } 
+
             elseif( $password === "" ) {
                 $error = "Error: password is required!";
             }
 
             elseif( $confirmpassword === "" ) {
-                $error ="Error: confirmpassword is required!";
+                $error ="Error: confirm password is required!";
             }
 
             elseif ( $password !== $confirmpassword ){
-                $error = "confirmed password must match password";
+                $error = "Error: confirmed password must match password";
             } 
 
             elseif (empty($interests)) {
@@ -47,14 +51,27 @@
             }
 
             else {
-                // All checks passed: store the user's data in the session 
-                $_SESSION['hasAccount'] = true;
-                $_SESSION['username'] = $username;
-                $_SESSION['email'] = $email;
-                $_SESSION['region'] = $region;
-                $_SESSION['interests'] = $interests;
+                //use password_hash() to create a new password hash using a strong one-way hashing algorithm to enhance security 
+                //https://www.php.net/manual/en/function.password-hash.php
+                $hashPassword = password_hash($password, PASSWORD_DEFAULT); 
+                $interestsText = implode(", ", $interests); // to convert array into text 
+                
+                //add new user into users table in database
+                $sql = "INSERT INTO users (username, email, password, region, interests) 
+                        VALUES ('$username', '$email', '$hashPassword', '$region', '$interestsText')";
+                $result = mysqli_query($con, $sql);
+                if ($result === true){
+                    // All checks passed: store the user's data in the session and database
+                    $_SESSION['hasAccount'] = true;
+                    $_SESSION['username'] = $username;
+                    $_SESSION['email'] = $email;
+                    $_SESSION['region'] = $region;
+                    $_SESSION['interests'] = $interests;    
+                }
+                else { 
+                    $error = "Error: Could not create your account! ";
+                }
             }
-        
        }
     
         $displayName = $_SESSION['username'] ?? "Guest";
