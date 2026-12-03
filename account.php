@@ -2,6 +2,8 @@
 
 
     session_start();
+    require("db.php");
+
     //when the Log out button (POST form) is submitted, clear all session data
     if (isset($_POST['logout'])) {
         session_unset();
@@ -18,9 +20,8 @@
     $interests = $_POST["interests"] ?? [];
 
     $error ="";
-    
         // Run the validation only when the form was submitted
-        if ($_SERVER["REQUEST_METHOD"] === "POST"){ 
+        if ((isset($_POST['register']))){ 
             if( $username === "" ) {
                 $error ="Error: Name is required!";
             } 
@@ -55,7 +56,7 @@
             }
         
        }
-
+    
         $displayName = $_SESSION['username'] ?? "Guest";
         $displayEmail = $_SESSION['email'] ?? "";
         $displayRegion = $_SESSION['region'] ?? ""; 
@@ -89,7 +90,7 @@
                 </ul>
             </div>
             <a href="recommendations.html">Recommendations</a>
-            <a href="Contact.html">Contact</a>
+            <a href="contact.php">Contact</a>
         </nav>
         <a href="account.php" class="navAccount accountActive" onclick="accountPopup(event)">
             <img src="images/account-icon.svg" alt="account icon" class="accountIcon">
@@ -100,15 +101,15 @@
         <?php if (!isset($_SESSION['hasAccount']) ) { ?>
         <dialog class="popup" id="signupPopup">
             <button type="button" onclick="closeDialog()" class="closePopup">×</button>
-            <form action="account.php" method="post">
+            <form action="account.php" method="post" id="registerForm">
                 <table>
-                    <h2 class="formLabel">Create your account</h2>
+                    <label class="formLabel">Create your account</label>
                     <tr>
                         <td><label for="username">Enter your name: </label></td>
                         <td><input type="text" id="username" name="username" required></td>
                     </tr>
                     <tr>
-                        <td><label for="email">Enter you email: </label></td>
+                        <td><label for="email">Enter your email: </label></td>
                         <td><input type="email" id="email" name="email" required></td>
                     </tr>
                     <tr>
@@ -151,9 +152,31 @@
                         </td>
                     </tr>
                     <tr>
-                        <td><input type="submit" value="Submit"></td>
+                        <td><input type="submit" value="Submit" name="register"></td>
                     </tr>
                 </table> 
+                <div class="switchForm">
+                    <button type="button" onclick="showLogin()" id="loginButton">Already have an account?</button>
+                </div>
+            </form>
+            <form action="account.php" method="post" id="loginForm">
+                <table>
+                    <label class="formLabel">Log in to your account</label>
+                    <tr>
+                        <td><label for="loginEmail">Enter your email: </label></td>
+                        <td><input type="email" id="loginEmail" name="email" required></td>
+                    </tr>
+                    <tr>
+                        <td><label for="loginPassword">Enter your password: </label></td>
+                        <td><input type="password" id="loginPassword" name="password" required minlength="8"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="submit" value="Login" name="login"></td>
+                    </tr>
+                </table>
+                <div class="switchForm">
+                    <button type="button" onclick="showRegister()" id="registerButton">Don't have an account? Sign up</button>
+                </div>
             </form>
             <p class="formError"><?php echo  $error; ?></p>
         </dialog>
@@ -201,7 +224,7 @@
                     <h4 class="ftitle">Plan</h4>
                     <ul>
                         <li><a href="recommendations.html">Recommendations</a></li>
-                        <li><a href="Contact.html">Contact Us</a></li>
+                        <li><a href="contact.php">Contact Us</a></li>
                         <li><a href="account.php">Your Account</a></li>
                     </ul>
                 </div>

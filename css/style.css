@@ -470,7 +470,8 @@ footer a:hover {
 }
 
 .formLabel {
-  width: 105px;
+  width: 200px;
+  font-weight: bold;
 }
 
 .popup input[type="text"],
@@ -529,6 +530,30 @@ footer a:hover {
 .formError {
   text-align: center;
   color: #661100;
+}
+
+#loginForm {
+  display: none;
+}
+
+#registerForm {
+  display: block;
+}
+
+.switchForm {
+  text-align: center;
+}
+
+#loginButton, #registerButton {
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: #9E5338;
+  font-family: "DM Sans", sans-serif;
+}
+
+#loginButton:hover, #registerButton:hover {
+  color: #172A36;
 }
 
 .interestGroup {
