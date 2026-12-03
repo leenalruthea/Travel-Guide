@@ -4,7 +4,7 @@
     session_start();
     require("db.php");
 
-    //when the Log out button (POST form) is submitted, clear all session data
+    // when the Log out button (POST form) is submitted, clear all session data
     if (isset($_POST['logout'])) {
         session_unset();
         // redirect to the same page to start fresh
@@ -27,23 +27,23 @@
             } 
         
             elseif( $email === "" ) {
-                $error ="Error: email is required!";
+                $error ="Error: Email is required!";
             }
 
             elseif (filter_var($email, FILTER_VALIDATE_EMAIL) === false) {
-                $error = "Error: please enter a valid email address";
+                $error = "Error: Please enter a valid email address";
             } 
 
             elseif( $password === "" ) {
-                $error = "Error: password is required!";
+                $error = "Error: Password is required!";
             }
 
             elseif( $confirmpassword === "" ) {
-                $error ="Error: confirm password is required!";
+                $error ="Error: Confirm password is required!";
             }
 
             elseif ( $password !== $confirmpassword ){
-                $error = "Error: confirmed password must match password";
+                $error = "Error: Confirmed password must match password";
             } 
 
             elseif (empty($interests)) {
@@ -51,29 +51,57 @@
             }
 
             else {
-                //use password_hash() to create a new password hash using a strong one-way hashing algorithm to enhance security 
-                //https://www.php.net/manual/en/function.password-hash.php
-                $hashPassword = password_hash($password, PASSWORD_DEFAULT); 
-                $interestsText = implode(", ", $interests); // to convert array into text 
-                
-                //add new user into users table in database
-                $sql = "INSERT INTO users (username, email, password, region, interests) 
-                        VALUES ('$username', '$email', '$hashPassword', '$region', '$interestsText')";
-                $result = mysqli_query($con, $sql);
-                if ($result === true){
-                    // All checks passed: store the user's data in the session and database
-                    $_SESSION['hasAccount'] = true;
-                    $_SESSION['username'] = $username;
-                    $_SESSION['email'] = $email;
-                    $_SESSION['region'] = $region;
-                    $_SESSION['interests'] = $interests;    
+                // check if the email is already registered
+                $checkSql = "SELECT email FROM users WHERE email = '$email' ";
+                $checkResult = mysqli_query($con, $checkSql);
+                if (mysqli_fetch_array($checkResult)) {
+                    $error = "Error: Email is already registered!";
                 }
-                else { 
-                    $error = "Error: Could not create your account! ";
+
+                else {
+                    // use password_hash() to create a new password hash using a strong one-way hashing algorithm to enhance security 
+                    // https://www.php.net/manual/en/function.password-hash.php
+                    $hashPassword = password_hash($password, PASSWORD_DEFAULT); 
+                    $interestsText = implode(", ", $interests); // to convert array into text 
+                    
+                    // add new user into users table in database
+                    $sql = "INSERT INTO users (username, email, password, region, interests) 
+                            VALUES ('$username', '$email', '$hashPassword', '$region', '$interestsText')";
+                    $result = mysqli_query($con, $sql);
+                    if ($result === true){
+                        // All checks passed: store the user's data in the session 
+                        $_SESSION['hasAccount'] = true;
+                        $_SESSION['username'] = $username;
+                        $_SESSION['email'] = $email;
+                        $_SESSION['region'] = $region;
+                        $_SESSION['interests'] = $interests;    
+                    }
+                    else { 
+                        $error = "Error: Could not create your account! ";
+                    }
                 }
-            }
+            }    
        }
     
+    // login an existing user
+    if (isset($_POST['login'])) {
+        $loginSql = "SELECT * FROM users WHERE email ='$email'";
+        $loginResult = mysqli_query($con, $loginSql);
+        $row = mysqli_fetch_array($loginResult, MYSQLI_ASSOC);
+
+        // password_verify() verifies that the given hash matches the given password.
+        // https://www.php.net/manual/en/function.password-verify.php
+        if ($row && password_verify($password, $row["password"])) {
+            $_SESSION["hasAccount"] = true;
+            $_SESSION["username"] = $row['username'];
+            $_SESSION["email"] = $row["email"];
+            $_SESSION["region"] = $row["region"];
+            $_SESSION["interests"] = explode(", ", $row["interests"]);
+        }
+        else {
+            $error = "Error: Wrong email or password!";
+        }
+    }
         $displayName = $_SESSION['username'] ?? "Guest";
         $displayEmail = $_SESSION['email'] ?? "";
         $displayRegion = $_SESSION['region'] ?? ""; 
@@ -118,7 +146,7 @@
         <?php if (!isset($_SESSION['hasAccount']) ) { ?>
         <dialog class="popup" id="signupPopup">
             <button type="button" onclick="closeDialog()" class="closePopup">×</button>
-            <form action="account.php" method="post" id="registerForm">
+            <form action="account.php" method="post" id="registerForm" <?php if (isset($_POST['login'])) { echo 'style="display:none"'; } ?>>
                 <table>
                     <label class="formLabel">Create your account</label>
                     <tr>
@@ -176,7 +204,7 @@
                     <button type="button" onclick="showLogin()" id="loginButton">Already have an account?</button>
                 </div>
             </form>
-            <form action="account.php" method="post" id="loginForm">
+            <form action="account.php" method="post" id="loginForm" <?php if (isset($_POST['login'])) { echo 'style="display:block"'; } ?>>
                 <table>
                     <label class="formLabel">Log in to your account</label>
                     <tr>
