@@ -23,31 +23,31 @@
         // Run the validation only when the form was submitted
         if (isset($_POST['register'])){ 
             if( $username === "" ) {
-                $error ="Error: Name is required!";
+                $error ="Name is required!";
             } 
         
             elseif( $email === "" ) {
-                $error ="Error: Email is required!";
+                $error ="Email is required!";
             }
 
             elseif (filter_var($email, FILTER_VALIDATE_EMAIL) === false) {
-                $error = "Error: Please enter a valid email address";
+                $error = "Please enter a valid email address";
             } 
 
             elseif( $password === "" ) {
-                $error = "Error: Password is required!";
+                $error = "Password is required!";
             }
 
             elseif( $confirmpassword === "" ) {
-                $error ="Error: Confirm password is required!";
+                $error ="Confirm password is required!";
             }
 
             elseif ( $password !== $confirmpassword ){
-                $error = "Error: Confirmed password must match password";
+                $error = "Confirmed password must match password";
             } 
 
             elseif (empty($interests)) {
-                $error = "Error: Please select at least one interest!";
+                $error = "Please select at least one interest!";
             }
 
             else {
@@ -55,7 +55,7 @@
                 $checkSql = "SELECT email FROM users WHERE email = '$email' ";
                 $checkResult = mysqli_query($con, $checkSql);
                 if (mysqli_fetch_array($checkResult)) {
-                    $error = "Error: Email is already registered!";
+                    $error = "Email is already registered!";
                 }
 
                 else {
@@ -77,7 +77,7 @@
                         $_SESSION['interests'] = $interests;    
                     }
                     else { 
-                        $error = "Error: Could not create your account! ";
+                        $error = "Could not create your account! ";
                     }
                 }
             }    
@@ -99,7 +99,7 @@
             $_SESSION["interests"] = explode(", ", $row["interests"]);
         }
         else {
-            $error = "Error: Wrong email or password!";
+            $error = "Wrong email or password!";
         }
     }
         $displayName = $_SESSION['username'] ?? "Guest";
