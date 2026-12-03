@@ -616,6 +616,7 @@ footer a:hover {
 /*end account page styles*/
 
 
+/* start recommendation styles*/
 .ar-section {
   display: flex;
   justify-content: center;
@@ -658,7 +659,7 @@ footer a:hover {
   color: #9E5338;
   border-bottom: 1px solid #9E5338;
 }
-
+/* end recommendation styles*/
 /*landmarks style starts here */
 .landmarks-nav-buttons {
   display: flex;
@@ -1068,6 +1069,42 @@ footer a:hover {
 .articles-page {
   display: block;
 }
+
+.articleButtons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px;
+}
+
+.articleButtons button {
+    padding: 12px 20px;
+    background-color: #172A36;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.articleButtons button:hover {
+    background-color: #9E5338;
+}
+
+.article img {
+    transition: transform 0.3s ease;
+}
+
+.article img:hover {
+    transform: scale(1.05);
+}
+.article img {
+    width: 100%;
+    max-width: 650px;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    margin: auto;
+}
+
 
 /* end of article landmark*/
 

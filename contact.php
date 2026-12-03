@@ -1,4 +1,5 @@
 <?php
+
 $name = $email = $message = "";
 $nameError = $emailError = $messageError = "";
 $success = false;
@@ -34,13 +35,29 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     } else {
         $message = test_input($_POST["message"]);
     }
-
-    if ($nameError === "" && $emailError === "" && $messageError === "") {
-
-        $success = true;
-        $name = $email = $message = "";
-    }
 }
+
+if(isset($_POST['submit'])) {
+if(empty($_POST['name']) || empty($_POST['email']) || empty($_POST['message'])) {
+    echo "Please fill in all fields."; } else {
+        $conn = new mysqli("localhost", "root", "", "turath");
+        if ($conn->connect_error) {
+            die("Connection failed: " . $conn->connect_error);
+        }
+     $name= $_POST['name'];
+     $email= $_POST['email'];
+     $message= $_POST['message'];
+
+     $sql = " INSERT INTO contact (name, email, message) VALUES ('$name', '$email', '$message')";
+     if ($conn->query($sql) === TRUE) {
+        echo "New Contact form was sent successfully";
+        } else {
+            echo "Error: " . $sql . "<br>" . $conn->error;
+    }
+    $conn->close();
+}
+}
+
 ?>
 
 
@@ -119,7 +136,11 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
       <br>
       <button type="submit" class="submitButton" name="submit">Submit -> </button>
 
-      <p id="whensub" style="display: none; ">Your message was sent! thank you for contacting us</p>
+      <?php if ($success) { ?>
+  <p id="whensub">Your message was sent! Thank you for contacting us.</p>
+<?php } ?>
+
+
     </form>
   </div>
 </section>
@@ -145,8 +166,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                     <h4 class="ftitle">Plan</h4>
                     <ul>
                         <li><a href="recommendations.html">Recommendations</a></li>
-                        <li><a href="contact.php">Contact Us</a></li>
-                        <li><a href="account.php">Your Account</a></li>
+                        <li><a href="Contact.html">Contact Us</a></li>
+                        <li><a href="account.html">Your Account</a></li>
                     </ul>
                 </div>
 
