@@ -41,18 +41,15 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             die("Connection failed: " . $conn->connect_error);
         }
 
-        $sql = "INSERT INTO contact (name, email, message) VALUES (?, ?, ?)";
+        $sql = "INSERT INTO contact (name, email, message) VALUES ('$name', '$email', '$message')";
         $stmt = $conn->prepare($sql);
-        $stmt->bind_param("sss", $name, $email, $message);
 
-        if ($stmt->execute()) {
+        if ($conn->query($sql) === TRUE) {
             $success = true;
             echo "<script>alert('New Contact form was sent successfully');</script>";
         } else {
             echo "Error: " . $sql . "<br>" . $stmt->error;
         }
-
-        $stmt->close();
         $conn->close();
     }
 }
@@ -87,8 +84,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             <img src="images/account-icon.svg" alt="account icon" class="accountIcon">
             <span>Account</span>
         </a>
-    </header>
-     <hr>
+    </header>     <hr>
 <br> <br>
 
 
