@@ -638,8 +638,10 @@ footer a:hover {
 }
 
 .Caard img {
-  width: 100%;
-  height: 200px;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
 }
 
 .Caard p {
