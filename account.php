@@ -2,7 +2,10 @@
 
 
     session_start();
-    require("db.php");
+
+    // get the connection from db.php
+    // stops the page if the file is missing
+    require("db.php"); 
 
     // when the Log out button (POST form) is submitted, clear all session data
     if (isset($_POST['logout'])) {

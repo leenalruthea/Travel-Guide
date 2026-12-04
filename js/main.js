@@ -64,7 +64,7 @@ function nextSlide(){
     show();
 }
 
-//moves to the previous slide
+// moves to the previous slide
 function prevSlide (){
     currentIndex --;
     if (currentIndex < 0) {
@@ -73,7 +73,7 @@ function prevSlide (){
     show();
 }
 
-//show();
+// show();
 if (document.getElementById("current")){
     show();
 }
@@ -86,28 +86,30 @@ if (signupPopup !== null ){
         signupPopup.showModal();
     }
 
+// when the account button is clicked, show the popup form
 function accountPopup(event){
     
     if (signupPopup !== null ){
         signupPopup.showModal();
         event.preventDefault();
     }
+    // if there is an existing account, open the account page automatically
     else {
-        return true;
+        return true; 
     }
 }
-
+// close the popup form
 function closeDialog() {
     signupPopup.close();
 }
 
-// 
+// show login form and hide register form 
 function showLogin() {
     document.getElementById("loginForm").style.display="block";
     document.getElementById("registerForm").style.display="none";
 }
 
-//
+// show register form and hide login form 
 function showRegister() {
     document.getElementById("loginForm").style.display="none";
     document.getElementById("registerForm").style.display="block";
