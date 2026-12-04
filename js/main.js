@@ -305,6 +305,8 @@ function showArticle(id) {
     document.getElementById("desertrock").style.display = "none";
     document.getElementById("nujuma").style.display = "none";
     document.getElementById("shebara").style.display = "none";
+    document.getElementById("wadilajab").style.display = "none";
+    document.getElementById("alula").style.display = "none";
 
     document.getElementById(id).style.display = "block";
 
