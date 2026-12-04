@@ -106,6 +106,7 @@
         $displayEmail = $_SESSION['email'] ?? "";
         $displayRegion = $_SESSION['region'] ?? ""; 
         $displayInterests = $_SESSION['interests'] ?? [];
+        $tripRegion = $_SESSION['region'] ?? "Saudi Arabia";
 ?>
 
 <!DOCTYPE html>
@@ -246,7 +247,7 @@
             
 
        <div class="nextTrip">
-            <h2 class="nextTripTitle">Planning a trip in <span id="region"><?php echo $displayRegion ?></span>?</h2>
+            <h2 class="nextTripTitle">Planning a trip in <span id="region"><?php echo $tripRegion ?></span>?</h2>
             <a href="landmarks.html" class="exploreBtn">Explore landmarks → </a>
        </div>
     </section>
