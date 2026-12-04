@@ -72,14 +72,21 @@ if(empty($_POST['name']) || empty($_POST['email']) || empty($_POST['message'])) 
 
     <body>
      <header>
-        <a href="" class="logo">Turath</a>
+        <a href="index.html" ><img src="images/logo.svg" alt="Turath" class="logo"></a>
         <nav class="navLinks">
             <a href="index.html" class="active">Home</a>
-            <a href="landmarks.html">Landmark</a>
+            <div class="dropdownheader">
+                <a href="landmarks.html">Landmark</a>
+                <ul class="dropdown">
+                    <li><a href="landmark-articles.html">Articles</a></li>
+                    <li><a href="landmarkevent.html">Events</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
             <a href="recommendations.html">Recommendations</a>
             <a href="contact.php">Contact</a>
         </nav>
-        <a href="account.html" class="navAccount">
+        <a href="account.php" class="navAccount" >
             <img src="images/account-icon.svg" alt="account icon" class="accountIcon">
             <span>Account</span>
         </a>
