@@ -48,7 +48,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             $success = true;
             echo "<script>alert('New Contact form was sent successfully');</script>";
         } else {
-            echo "Error: " . $sql . "<br>" . $stmt->error;
+            echo "Error: your message could not be sent. " . $conn->error;
         }
         $conn->close();
     }
