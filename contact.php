@@ -42,7 +42,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         }
 
         $sql = "INSERT INTO contact (name, email, message) VALUES ('$name', '$email', '$message')";
-        $stmt = $conn->prepare($sql);
+    
 
         if ($conn->query($sql) === TRUE) {
             $success = true;
