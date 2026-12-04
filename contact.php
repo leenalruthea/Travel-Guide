@@ -166,7 +166,7 @@ if(empty($_POST['name']) || empty($_POST['email']) || empty($_POST['message'])) 
                     <h4 class="ftitle">Plan</h4>
                     <ul>
                         <li><a href="recommendations.html">Recommendations</a></li>
-                        <li><a href="Contact.html">Contact Us</a></li>
+                        <li><a href="Contact.php">Contact Us</a></li>
                         <li><a href="account.html">Your Account</a></li>
                     </ul>
                 </div>
