@@ -430,6 +430,38 @@ footer a:hover {
   font-size: 0.9rem;
 }
 
+@media (max-width: 768px) {
+  .homeTop {
+    flex-direction: column;
+  }
+  
+  .homeMap {
+    min-height: 40vh;
+    padding: 20px;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .articles, .faq {
+    padding: 40px 20px;
+    flex-direction: column;
+  }
+
+  .articles {
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .articlesTitle {
+    font-size: 1.5rem;
+  }
+
+  .faqRight {
+    width: 100%;
+  }
+}
 /*end home page styles*/
 
 /*start account page styles*/
