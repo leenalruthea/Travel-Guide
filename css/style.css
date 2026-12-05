@@ -745,6 +745,15 @@ footer a:hover {
   }
 
 }
+.landmarks-nav-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .nav-pill-btn {
+    text-align: center;
+  }
+
 
 /* end recommendation styles*/
 
