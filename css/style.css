@@ -1079,8 +1079,21 @@ footer a:hover {
   line-height: 1.8;
 }
 
+@media (max-width: 768px) {
 
+  .landmarksArticles {
+    padding: 30px 20px;
+  }
 
+  .description h1 {
+    font-size: 2rem;
+  }
+
+  .landmarkBoot {
+    grid-template-columns: 1fr;
+  }
+
+}
 
 .articles-page {
   display: block;
