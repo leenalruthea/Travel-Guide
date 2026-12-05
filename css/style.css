@@ -1220,7 +1220,51 @@ footer a:hover {
     display: block;
     margin: auto;
 }
+@media (max-width: 768px) {
 
+  .articles-page {
+    display: block;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  .articles-page .description {
+    width: 100%;
+  }
+
+  .articles-page .description h1 {
+    font-size: 2rem;
+  }
+
+  .landmarkBoot {
+    display: block;
+    width: 100%;
+  }
+
+  .articleButtons {
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px 0;
+  }
+
+  .articleButtons button {
+    width: 100%;
+  }
+
+  .article {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .article img {
+    width: 100%;
+    max-width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+
+}
 
 /* end of article landmark*/
 
