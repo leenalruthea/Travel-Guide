@@ -1532,9 +1532,13 @@ label {
     padding: 30px;
   }
 
-  .contact .contactForm {
-    padding: 30px;
-  }
-  
+ .contact .contactForm {
+  width: 100%;
+  flex: 1;
+  background-color: #FBF6F1;
+  padding: 50px 60px;
+  display:block;
+  width: 75%;
+}
 }
 /* Contact Layout end here */
