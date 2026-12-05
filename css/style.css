@@ -745,13 +745,13 @@ footer a:hover {
   }
 
 }
-.landmarks-nav-buttons {
+ .articleButtons {
     flex-direction: column;
     align-items: stretch;
   }
 
-  .nav-pill-btn {
-    text-align: center;
+  .articleButtons button {
+    width: 100%;
   }
 
 
