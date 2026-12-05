@@ -4,7 +4,7 @@ $name = $email = $message = "";
 $nameError = $emailError = $messageError = "";
 $success = false;
 
-function test_input($data) {
+function test_input(string $data) {
     $data = trim($data);
     $data = stripslashes($data);
     return $data;
