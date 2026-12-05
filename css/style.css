@@ -721,7 +721,36 @@ footer a:hover {
   color: #9E5338;
   border-bottom: 1px solid #9E5338;
 }
+
+@media (max-width: 768px) {
+  .ar-section {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .Caard {
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .landmarksArticles {
+    padding: 20px;
+  }
+
+  .landmarkBoot {
+    grid-template-columns: 1fr;
+  }
+
+  .article img {
+    height: 200px;
+  }
+
+}
+
 /* end recommendation styles*/
+
+
+
+
 /*landmarks style starts here */
 .landmarks-nav-buttons {
   display: flex;
