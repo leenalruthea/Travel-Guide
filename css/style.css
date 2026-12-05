@@ -166,6 +166,34 @@ footer a:hover {
   margin: 0;
 }
 
+@media (max-width: 768px){
+  header {
+    flex-wrap: wrap;
+    padding: 15px 20px;
+    gap: 10px;
+  }
+  
+  .navLinks {
+    order: 3;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  footer {
+    padding: 30px 50px;
+  }
+
+  .footerTop {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footerLeft .logo {
+    height: 70px;
+  }
+
+}
 /* end body, header, and footer styles*/
 
 /*start home page styles*/
@@ -1052,21 +1080,7 @@ footer a:hover {
 }
 
 
-@media (max-width: 768px) {
 
-  .landmarksArticles {
-    padding: 30px 20px;
-  }
-
-  .description h1 {
-    font-size: 2rem;
-  }
-
-  .landmarkBoot {
-    grid-template-columns: 1fr;
-  }
-
-}
 
 .articles-page {
   display: block;
