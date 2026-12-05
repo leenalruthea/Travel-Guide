@@ -754,6 +754,23 @@ footer a:hover {
     width: 100%;
   }
 
+  /* Article Boxes and Images */
+  .landmarkBoot {
+    grid-template-columns: 1fr;
+  }
+
+  .article {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .article img {
+    width: 100%;
+    max-width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+
 
 /* end recommendation styles*/
 
