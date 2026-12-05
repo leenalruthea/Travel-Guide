@@ -1519,4 +1519,22 @@ label {
   font-family: serif;
 }
 
+@media (max-width: 768px) {
+  .contact .sectionContent {
+    flex-direction: column;
+    padding: 30px;
+  }
+
+  .contact .contactInfoContainer {
+    flex: 1;
+    border-right: none;
+    border-bottom: 1px solid #dfd5c9;
+    padding: 30px;
+  }
+
+  .contact .contactForm {
+    padding: 30px;
+  }
+  
+}
 /* Contact Layout end here */
