@@ -72,7 +72,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
      <header>
         <a href="index.html" ><img src="images/logo.svg" alt="Turath" class="logo"></a>
         <nav class="navLinks">
-            <a href="index.html" class="active">Home</a>
+            <a href="index.html">Home</a>
             <div class="dropdownheader">
                 <a href="landmarks.html">Landmark</a>
                 <ul class="dropdown">
@@ -82,7 +82,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 </ul>
             </div>
             <a href="recommendations.html">Recommendations</a>
-            <a href="contact.php">Contact</a>
+            <a href="contact.php" class="active">Contact</a>
         </nav>
         <a href="account.php" class="navAccount" >
             <img src="images/account-icon.svg" alt="account icon" class="accountIcon">
