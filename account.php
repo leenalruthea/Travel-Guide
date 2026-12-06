@@ -234,6 +234,7 @@
             <p class="t1">Your Personal Guide</p>
             <h1 class="name">Welcome back, <span id="name"><?php echo $displayName; ?></span></h1>
        </div> 
+        
        <div class="accountBottom">
             <div class="profileInfo">
                 <p class="t1">Email: </p>
@@ -242,12 +243,14 @@
                 <p id="userRegion"><?php echo $displayRegion ?></p>
                 <p class="t1">Interests: </p>
                 <p id="userInterests"><?php echo implode(", ", $displayInterests); ?></p>
+                <?php if (isset($_SESSION['hasAccount']) ) { ?>
                 <form action="account.php" method="post" class="logoutForm" >
                     <button type="submit" name="logout" class="logout"> Log out </button>
                 </form>
+                <?php } ?>
             </div>    
        </div>
-            
+        
 
        <div class="nextTrip">
             <h2 class="nextTripTitle">Planning a trip in <span id="region"><?php echo $tripRegion ?></span>?</h2>
