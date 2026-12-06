@@ -673,6 +673,27 @@ footer a:hover {
   background-color: #172A36;
 }
 
+@media (max-width: 768px) {
+  .popup {
+    padding: 15px;
+    max-height: 90vh
+  }
+
+  .name {
+    font-size: 2rem;
+  }
+
+  .nextTrip {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .popup td{
+    display: block;
+    padding: 3px 10px;
+  }
+}
 /*end account page styles*/
 
 

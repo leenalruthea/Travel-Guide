@@ -205,7 +205,7 @@
                     </tr>
                 </table> 
                 <div class="switchForm">
-                    <button type="button" onclick="showLogin()" id="loginButton">Already have an account?</button>
+                    <button type="button" onclick="showLogin()" id="loginButton">Already have an account? <span>Log in</span> </button>
                 </div>
             </form>
             <form action="account.php" method="post" id="loginForm" <?php if (isset($_POST['login'])) { echo 'style="display:block"'; } ?>>
@@ -224,7 +224,7 @@
                     </tr>
                 </table>
                 <div class="switchForm">
-                    <button type="button" onclick="showRegister()" id="registerButton">Don't have an account? Sign up</button>
+                    <button type="button" onclick="showRegister()" id="registerButton">Don't have an account? <span>Sign up</span></button>
                 </div>
             </form>
             <p class="formError"><?php echo  $error; ?></p>
