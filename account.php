@@ -119,7 +119,9 @@
         $displayInterests = $_SESSION['interests'] ?? [];
         $tripRegion = $_SESSION['region'] ?? "Saudi Arabia";
         // Associative array for every region
-        $regionArray = array("Riyadh" => "boulevard,diriyah","Makkah" =>"shafii,makkah", "Madinah" => "prophet,alula","Al-Qassim" =>"qassim", "Eastern Province" => "eastern", "Asir" =>"asir", "Tabuk" => "neom", "Hail" => "hail", "Jazan" => "jazan", "Najran" => "najran", "Al Jouf" => "aljouf", "Al Bahah" => "albaha", "Northern Borders" => "northern" );
+        $regionArray = array("Riyadh" => "boulevard,diriyah","Makkah" =>"shafii,makkah", "Madinah" => "prophet,alula","Al-Qassim" =>"qassim,shnanah",
+                            "Eastern Province" => "eastern", "Asir" =>"asir", "Tabuk" => "neom", "Hail" => "hail", "Jazan" => "jazan", "Najran" => "najran",
+                            "Al Jouf" => "aljouf", "Al Bahah" => "albaha", "Northern Borders" => "northern" );
         if (isset($_SESSION["hasAccount"]) && isset($regionArray[$displayRegion])) {
             $exploreLink = "gallery.html?region=" . $regionArray[$displayRegion] ;
         }
