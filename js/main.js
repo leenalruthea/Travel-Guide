@@ -114,6 +114,34 @@ function showRegister() {
     document.getElementById("loginForm").style.display="none";
     document.getElementById("registerForm").style.display="block";
 }
+
+// show only the gallery sections of users region 
+function showRegion() {
+    // return the querystring part of a URL
+    // https://www.w3schools.com/jsref/prop_loc_search.asp
+    let query = location.search;
+    
+    // opened from the menu show all regions
+    if (query === "" ) {
+        return;
+    }
+
+    const sections = document.querySelectorAll(".gallery-group");
+    // loop based on filterGallery()
+    sections.forEach(function(sec) {
+        if (query.includes(sec.id)) {
+            sec.style.display = "block";
+        }
+        else {
+            sec.style.display = "none";
+        }
+    });
+}
+
+// run showRegion only on the gallery page 
+if (document.getElementById("btn-all")) {
+    showRegion();
+}
 // ---  End Home & Account Interactions ---
 
 // Recommendations page 
@@ -175,6 +203,8 @@ topBut.className = "topBut";
     };
 
 }
+
+
 // --- Landmarks & Gallery Interactions ---
 
 // Highlight clicked landmark card
@@ -258,7 +288,7 @@ if (theform) {
 
 }
 //Source https://www.w3schools.com/howto/howto_js_scroll_to_top.asp
-//A back to the top button to go bvack up in the event page
+//A back to the top button to go back up in the event page
 let backupbutton = document.getElementById("backup");
 window.onscroll = function() {
 scrollFunction()

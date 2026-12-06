@@ -118,6 +118,14 @@
         $displayRegion = $_SESSION['region'] ?? ""; 
         $displayInterests = $_SESSION['interests'] ?? [];
         $tripRegion = $_SESSION['region'] ?? "Saudi Arabia";
+        // Associative array for every region
+        $regionArray = array("Riyadh" => "boulevard,diriyah","Makkah" =>"shafii,makkah", "Madinah" => "prophet,alula","Al-Qassim" =>"qassim", "Eastern Province" => "eastern", "Asir" =>"asir", "Tabuk" => "neom", "Hail" => "hail", "Jazan" => "jazan", "Najran" => "najran", "Al Jouf" => "aljouf", "Al Bahah" => "albaha", "Northern Borders" => "northern" );
+        if (isset($_SESSION["hasAccount"]) && isset($regionArray[$displayRegion])) {
+            $exploreLink = "gallery.html?region=" . $regionArray[$displayRegion] ;
+        }
+        else {
+            $exploreLink = "gallery.html" ;
+        }
 ?>
 
 <!DOCTYPE html>
@@ -192,7 +200,7 @@
                             <option value="Jazan">Jazan</option>
                             <option value="Najran">Najran</option>
                             <option value="Al Bahah">Al Bahah</option>
-                            <option value="Al Jawf">Al Jawf</option>
+                            <option value="Al Jouf">Al Jouf</option>
                         </select></td>
                     </tr>
                     <tr>
@@ -273,7 +281,7 @@
 
        <div class="nextTrip">
             <h2 class="nextTripTitle">Planning a trip in <span id="region"><?php echo $tripRegion ?></span>?</h2>
-            <a href="landmarks.html" class="exploreBtn">Explore landmarks → </a>
+            <a href="<?php echo $exploreLink; ?>" class="exploreBtn">Explore your region → </a> 
        </div>
     </section>
     <footer>
