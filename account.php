@@ -240,7 +240,13 @@
         <?php } ?>
        <div class="accountTop">
             <p class="t1">Your Personal Guide</p>
+            <!-- show "Welcome back" only for logged in users -->
+            <?php  if (isset($_SESSION['hasAccount']) ) { ?>
             <h1 class="name">Welcome back, <span id="name"><?php echo $displayName; ?></span></h1>
+            <?php }
+            else { ?>
+                <h1 class="name">Welcome, <span id="name"><?php echo $displayName; ?></span></h1> 
+            <?php  } ?>
        </div> 
         
        <div class="accountBottom">
@@ -255,7 +261,12 @@
                 <form action="account.php" method="post" class="logoutForm" >
                     <button type="submit" name="logout" class="logout"> Log out </button>
                 </form>
-                <?php } ?>
+                <?php } 
+                else { ?>
+                <div class="logoutForm">
+                    <button type="button" onclick="signupPopup.showModal()" class="logout">Sign up / Log in</button>
+                </div>
+                <?php }?>
             </div>    
        </div>
         
