@@ -151,7 +151,7 @@
         <dialog class="popup" id="signupPopup">
             <button type="button" onclick="closeDialog()" class="closePopup">×</button>
             <form action="account.php" method="post" id="registerForm" <?php if (isset($_POST['login'])) { echo 'style="display:none"'; } ?>>
-                <label class="formLabel">Create your account</label>
+                <h3 class="formLabel">Create your account</h3>
                 <table>
                     <tr>
                         <td><label for="username">Enter your name: </label></td>
@@ -209,7 +209,7 @@
                 </div>
             </form>
             <form action="account.php" method="post" id="loginForm" <?php if (isset($_POST['login'])) { echo 'style="display:block"'; } ?>>
-                <label class="formLabel">Log in to your account</label>    
+                <h3 class="formLabel">Log in to your account</h3>    
                 <table>
                     <tr>
                         <td><label for="loginEmail">Enter your email: </label></td>
