@@ -26,31 +26,39 @@
         // Run the validation only when the form was submitted
         if (isset($_POST['register'])){ 
             if( $username === "" ) {
-                $error ="Name is required!";
+                $error ="Name is required.";
             } 
+
+            elseif (strlen($username) > 50) {
+                $error = "Name must be 50 characters or less.";
+            }
         
             elseif( $email === "" ) {
-                $error ="Email is required!";
+                $error ="Email is required.";
             }
 
             elseif (filter_var($email, FILTER_VALIDATE_EMAIL) === false) {
-                $error = "Please enter a valid email address";
+                $error = "Please enter a valid email address.";
             } 
 
             elseif( $password === "" ) {
-                $error = "Password is required!";
+                $error = "Password is required.";
+            }
+
+            elseif (strlen($password) < 8) {
+                $error = "Password must be at least 8 characters.";
             }
 
             elseif( $confirmpassword === "" ) {
-                $error ="Confirm password is required!";
+                $error ="Confirm password is required.";
             }
 
             elseif ( $password !== $confirmpassword ){
-                $error = "Confirmed password must match password";
+                $error = "Passwords do not match.";
             } 
 
             elseif (empty($interests)) {
-                $error = "Please select at least one interest!";
+                $error = "Please select at least one interest.";
             }
 
             else {
@@ -58,7 +66,7 @@
                 $checkSql = "SELECT email FROM users WHERE email = '$email' ";
                 $checkResult = mysqli_query($con, $checkSql);
                 if (mysqli_fetch_array($checkResult)) {
-                    $error = "Email is already registered!";
+                    $error = "Email is already registered.";
                 }
 
                 else {
@@ -80,7 +88,7 @@
                         $_SESSION['interests'] = $interests;    
                     }
                     else { 
-                        $error = "Could not create your account! ";
+                        $error = "Could not create your account.";
                     }
                 }
             }    
@@ -102,7 +110,7 @@
             $_SESSION["interests"] = explode(", ", $row["interests"]);
         }
         else {
-            $error = "Wrong email or password!";
+            $error = "Wrong email or password.";
         }
     }
         $displayName = $_SESSION['username'] ?? "Guest";
@@ -154,24 +162,24 @@
                 <h3 class="formLabel">Create your account</h3>
                 <table>
                     <tr>
-                        <td><label for="username">Enter your name: </label></td>
-                        <td><input type="text" id="username" name="username" required placeholder="Name"></td>
+                        <td><label for="username">Name: </label></td>
+                        <td><input type="text" id="username" name="username" required maxlength="50" placeholder="Your Name"></td>
                     </tr>
                     <tr>
-                        <td><label for="email">Enter your email: </label></td>
-                        <td><input type="email" id="email" name="email" required placeholder="example@example.com"></td>
+                        <td><label for="email">Email: </label></td>
+                        <td><input type="email" id="email" name="email" required maxlength="100" placeholder="example@example.com"></td>
                     </tr>
                     <tr>
-                        <td><label for="password">Enter your password: </label></td>
+                        <td><label for="password">Password: </label></td>
                         <td><input type="password" id="password" name="password" required minlength="8" placeholder="********"></td>
                     </tr>
                     <tr>
-                        <td><label for="confirmpassword">Confirm your password: </label></td>
+                        <td><label for="confirmpassword">Confirm password: </label></td>
                         <td><input type="password" id="confirmpassword" name="confirmpassword" required minlength="8" placeholder="********"> </td>
                     </tr>
                     <tr>
-                        <td><label for="region">Home region: </label></td>
-                        <td><select name="region">
+                        <td><label for="regionSelect">Home region: </label></td>
+                        <td><select name="region" id="regionSelect">
                             <option value="Riyadh">Riyadh</option>
                             <option value="Makkah">Makkah</option>
                             <option value="Madinah">Madinah</option>
@@ -201,7 +209,7 @@
                         </td>
                     </tr>
                     <tr>
-                        <td><input type="submit" value="Submit" name="register"></td>
+                        <td><input type="submit" value="Create account" name="register"></td>
                     </tr>
                 </table> 
                 <div class="switchForm">
@@ -220,7 +228,7 @@
                         <td><input type="password" id="loginPassword" name="password" required minlength="8" placeholder="********"></td>
                     </tr>
                     <tr>
-                        <td><input type="submit" value="Login" name="login"></td>
+                        <td><input type="submit" value="Log in" name="login"></td>
                     </tr>
                 </table>
                 <div class="switchForm">
@@ -239,7 +247,7 @@
             <div class="profileInfo">
                 <p class="t1">Email: </p>
                 <p id="userEmail"> <?php echo $displayEmail ?></p>
-                <p class="t1">Home Region: </p>
+                <p class="t1">Home region: </p>
                 <p id="userRegion"><?php echo $displayRegion ?></p>
                 <p class="t1">Interests: </p>
                 <p id="userInterests"><?php echo implode(", ", $displayInterests); ?></p>
