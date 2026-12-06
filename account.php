@@ -151,23 +151,23 @@
         <dialog class="popup" id="signupPopup">
             <button type="button" onclick="closeDialog()" class="closePopup">×</button>
             <form action="account.php" method="post" id="registerForm" <?php if (isset($_POST['login'])) { echo 'style="display:none"'; } ?>>
+                <label class="formLabel">Create your account</label>
                 <table>
-                    <label class="formLabel">Create your account</label>
                     <tr>
                         <td><label for="username">Enter your name: </label></td>
-                        <td><input type="text" id="username" name="username" required></td>
+                        <td><input type="text" id="username" name="username" required placeholder="Name"></td>
                     </tr>
                     <tr>
                         <td><label for="email">Enter your email: </label></td>
-                        <td><input type="email" id="email" name="email" required></td>
+                        <td><input type="email" id="email" name="email" required placeholder="example@example.com"></td>
                     </tr>
                     <tr>
                         <td><label for="password">Enter your password: </label></td>
-                        <td><input type="password" id="password" name="password" required minlength="8"></td>
+                        <td><input type="password" id="password" name="password" required minlength="8" placeholder="********"></td>
                     </tr>
                     <tr>
                         <td><label for="confirmpassword">Confirm your password: </label></td>
-                        <td><input type="password" id="confirmpassword" name="confirmpassword" required minlength="8"> </td>
+                        <td><input type="password" id="confirmpassword" name="confirmpassword" required minlength="8" placeholder="********"> </td>
                     </tr>
                     <tr>
                         <td><label for="region">Home region: </label></td>
@@ -209,15 +209,15 @@
                 </div>
             </form>
             <form action="account.php" method="post" id="loginForm" <?php if (isset($_POST['login'])) { echo 'style="display:block"'; } ?>>
+                <label class="formLabel">Log in to your account</label>    
                 <table>
-                    <label class="formLabel">Log in to your account</label>
                     <tr>
                         <td><label for="loginEmail">Enter your email: </label></td>
-                        <td><input type="email" id="loginEmail" name="email" required></td>
+                        <td><input type="email" id="loginEmail" name="email" required placeholder="example@example.com"></td>
                     </tr>
                     <tr>
                         <td><label for="loginPassword">Enter your password: </label></td>
-                        <td><input type="password" id="loginPassword" name="password" required minlength="8"></td>
+                        <td><input type="password" id="loginPassword" name="password" required minlength="8" placeholder="********"></td>
                     </tr>
                     <tr>
                         <td><input type="submit" value="Login" name="login"></td>

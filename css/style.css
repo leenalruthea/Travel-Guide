@@ -529,9 +529,10 @@ footer a:hover {
   padding: 8px 10px;
 }
 
-.formLabel {
-  width: 200px;
+.popup .formLabel {
   font-weight: bold;
+  display: block;
+  text-align: center;
 }
 
 .popup input[type="text"],
@@ -624,7 +625,6 @@ footer a:hover {
 
 .popup label {
   display: inline-flex;
-  align-items: center;
   gap: 6px;
   cursor: pointer;
   color: #172A36;
