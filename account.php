@@ -172,12 +172,13 @@
                 <h3 class="formLabel">Create your account</h3>
                 <table>
                     <tr>
+                        <!-- keep the name and email after an error -->
                         <td><label for="username">Name: </label></td>
-                        <td><input type="text" id="username" name="username" required maxlength="50" placeholder="Your Name"></td>
+                        <td><input type="text" id="username" name="username" required maxlength="50" placeholder="Your Name" value="<?php echo $username; ?>"></td>
                     </tr>
                     <tr>
                         <td><label for="email">Email: </label></td>
-                        <td><input type="email" id="email" name="email" required maxlength="100" placeholder="example@example.com"></td>
+                        <td><input type="email" id="email" name="email" required maxlength="100" placeholder="example@example.com" value="<?php echo $email; ?>"></td>
                     </tr>
                     <tr>
                         <td><label for="password">Password: </label></td>
