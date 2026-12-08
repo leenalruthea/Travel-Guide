@@ -36,15 +36,6 @@ CREATE TABLE `contact` (
   `message` varchar(250) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
---
--- Dumping data for table `contact`
---
-
-INSERT INTO `contact` (`id`, `name`, `email`, `message`) VALUES
-(1, 'Razan', 'memesooo@gmail.com', 'hellooo'),
-(21, 'razan', 'ffF@gamil.com', 'firsdt good try'),
-(22, 'razan', 'ffF@gamil.com', 'try'),
-(23, 'razan', 'ffF@gamil.com', 'try');
 
 -- --------------------------------------------------------
 
@@ -93,7 +84,7 @@ ALTER TABLE `users`
 -- AUTO_INCREMENT for table `contact`
 --
 ALTER TABLE `contact`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=24;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=1;
 
 --
 -- AUTO_INCREMENT for table `users`
