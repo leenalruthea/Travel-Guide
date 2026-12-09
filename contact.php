@@ -148,7 +148,7 @@ $Safemessage = $conn->real_escape_string($_POST['message']);
 
       <label for="email">Email Address: </label> 
       <br>
-      <input type="email" id="email" class="input" required placeholder="Email Address" name="email">
+      <input type="text" id="email" class="input" required placeholder="Email Address" name="email">
       <span class="error"> <?php echo $emailError; ?> </span>
       <br> 
       <label for="message">Your Message: </label>
