@@ -136,7 +136,7 @@ $Safemessage = $conn->real_escape_string($_POST['message']);
       </li>
     </ul>
     </div>
-    <form class="contactForm" action="contact.php" method="post" >
+    <form class="contactForm" action="contact.php" method="post" novalidate >
       
       <label for="name">Your Name: </label> 
       <br>
