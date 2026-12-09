@@ -145,9 +145,9 @@ if (document.getElementById("btn-all")) {
 // ---  End Home & Account Interactions ---
 
 // Recommendations page 
-
+//Recommendations image
 const images = document.querySelectorAll(".Caard img");
-
+//image zoom
 images.forEach(function(image) {
 
     image.onclick = function() {
@@ -165,9 +165,9 @@ images.forEach(function(image) {
 
 
 // Landmark Articles page 
-
+// Article Images
 const articleImages = document.querySelectorAll(".article img");
-
+// Image Zoom
 articleImages.forEach(function(image) {
 
     image.onclick = function() {
@@ -178,12 +178,9 @@ articleImages.forEach(function(image) {
         else {
             image.style.transform = "scale(1.5)";
         }
-
     };
-
 });
-
-
+// Back to Top Buton
 if (document.querySelector(".article")) {
 
     const topBut = document.createElement("button");
