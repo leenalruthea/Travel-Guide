@@ -1,15 +1,17 @@
 <?php
-
+//Variables that hold the values the visitor typed
 $name = $email = $message = "";
+//Variables that hold an error message for each field
 $nameError = $emailError = $messageError = "";
+//false until contact form is sent successfully
 $success = false;
-
+//function that cleans up user input
 function test_input(string $data) {
     $data = trim($data);
     $data = stripslashes($data);
     return $data;
 }
-
+//only run the validation code when the form is submitted
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
     if (empty($_POST["name"])) {
         $nameError = "Name is required";
@@ -34,22 +36,27 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         $message = test_input($_POST["message"]);
     }
 
+
+    //Save to the data base
+    //only runs when the submit button is pressed
     if (isset($_POST['submit']) && $nameError == "" && $emailError == "" && $messageError == "") {
         $conn = new mysqli("localhost", "root", "", "turath");
-
+//connect to the DB mySQL
         if ($conn->connect_error) {
             die("Connection failed: " . $conn->connect_error);
         }
 
         $sql = "INSERT INTO contact (name, email, message) VALUES ('$name', '$email', '$message')";
     
-
+//run query() and it returns true when the insert is succeeds
         if ($conn->query($sql) === TRUE) {
             $success = true;
             echo "<script>alert('New Contact form was sent successfully');</script>";
         } else {
             echo "Error: your message could not be sent. " . $conn->error;
         }
+
+        //close the connection to database
         $conn->close();
     }
 }
@@ -125,7 +132,9 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
       <label for="name">Your Name: </label> 
       <br>
       <input type="text" id="name" required class="input" placeholder="Full Name" name="name">
-      <span class="error"> <?php echo $nameError; ?> </span>
+        
+    <!--Error message--> 
+        <span class="error"> <?php echo $nameError; ?> </span>
        <br>
 
       <label for="email">Email Address: </label> 
