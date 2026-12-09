@@ -14,7 +14,7 @@ function test_input(string $data) {
 
 
 
-//Form validation
+
 //only run the validation code when the form is submitted
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
     if (empty($_POST["name"])) {
