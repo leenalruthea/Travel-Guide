@@ -11,6 +11,10 @@ function test_input(string $data) {
     $data = stripslashes($data);
     return $data;
 }
+
+
+
+//Form validation
 //only run the validation code when the form is submitted
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
     if (empty($_POST["name"])) {
@@ -46,7 +50,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             die("Connection failed: " . $conn->connect_error);
         }
 
-        $sql = "INSERT INTO contact (name, email, message) VALUES ('$name', '$email', '$message')";
+//Escape special characters like '
+$Safename = $conn->real_escape_string($_POST['name']);
+$Safeemail = $conn->real_escape_string($_POST['email']);
+$Safemessage = $conn->real_escape_string($_POST['message']);
+
+        $sql = "INSERT INTO contact (name, email, message) VALUES ('$Safename', '$Safeemail', '$Safemessage')";
     
 //run query() and it returns true when the insert is succeeds
         if ($conn->query($sql) === TRUE) {
