@@ -88,7 +88,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             <img src="images/account-icon.svg" alt="account icon" class="accountIcon">
             <span>Account</span>
         </a>
-    </header>     <hr>
+    </header>     
 <br> <br>
 
 
