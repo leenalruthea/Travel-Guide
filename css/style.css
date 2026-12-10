@@ -672,6 +672,11 @@ footer a:hover {
   background-color: #172A36;
 }
 
+.success {
+  color: darkolivegreen;
+  margin-top:10px ;
+}
+
 @media (max-width: 768px) {
   .popup {
     padding: 15px;
