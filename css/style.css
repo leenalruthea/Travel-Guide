@@ -1363,7 +1363,7 @@ figcaption {
   color: rgb(255, 255, 255);
 }
 
-
+/* Small menu (Articles / Events / Regions) */
 .list {
   grid-column: 2px;
   grid-row: 4;
@@ -1408,6 +1408,7 @@ h1 {
   font-family: "Playfair Display", serif;
 }
 
+/* "Back to the top!" button */
 #backup {
 
   border-radius: 1px;
