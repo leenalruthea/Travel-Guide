@@ -232,7 +232,7 @@
                 <table>
                     <tr>
                         <td><label for="loginEmail">Enter your email: </label></td>
-                        <td><input type="email" id="loginEmail" name="email" required placeholder="example@example.com"></td>
+                        <td><input type="email" id="loginEmail" name="email" required placeholder="example@example.com"  value="<?php echo $email; ?>"></td>
                     </tr>
                     <tr>
                         <td><label for="loginPassword">Enter your password: </label></td>
