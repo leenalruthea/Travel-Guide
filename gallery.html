@@ -31,43 +31,67 @@
 </header>
 
 <main class="gallery-page">
+<!--banner-->
 <div class="gallery-banner">
 <h2 class="gallery-title">Photo Gallery</h2>
 <p class="gallery-desc">Explore visual moments organized by landmark across Saudi Arabia.</p>
 </div>
 
+<!--filter buttons bar - ids must match section ids-->
 <div class="gallery-filter-bar">
 <button type="button" class="filter-btn active" id="btn-all" onclick="filterGallery('all', 'btn-all')">All</button>
+  
 <button type="button" class="filter-btn" id="btn-shafii" onclick="filterGallery('shafii', 'btn-shafii')">Jeddah</button>
+
+  
 <button type="button" class="filter-btn" id="btn-prophet" onclick="filterGallery('prophet', 'btn-prophet')">Al-Madinah</button>
+  
 <button type="button" class="filter-btn" id="btn-alula" onclick="filterGallery('alula', 'btn-alula')">AlUla</button>
+  
 <button type="button" class="filter-btn" id="btn-diriyah" onclick="filterGallery('diriyah', 'btn-diriyah')">Diriyah</button>
+  
 <button type="button" class="filter-btn" id="btn-neom" onclick="filterGallery('neom', 'btn-neom')">Tabuk</button>
+  
 <button type="button" class="filter-btn" id="btn-qassim" onclick="filterGallery('qassim', 'btn-qassim')">Al-Qassim</button>
+
+  
 <button type="button" class="filter-btn" id="btn-asir" onclick="filterGallery('asir', 'btn-asir')">Asir</button>
+  
 <button type="button" class="filter-btn" id="btn-eastern" onclick="filterGallery('eastern', 'btn-eastern')">Eastern Province</button>
+  
 <button type="button" class="filter-btn" id="btn-hail" onclick="filterGallery('hail', 'btn-hail')">Ha'il</button>
+  
 <button type="button" class="filter-btn" id="btn-jazan" onclick="filterGallery('jazan', 'btn-jazan')">Jazan</button>
+  
 <button type="button" class="filter-btn" id="btn-aljouf" onclick="filterGallery('aljouf', 'btn-aljouf')">Al-Jouf</button>
+  
 <button type="button" class="filter-btn" id="btn-najran" onclick="filterGallery('najran', 'btn-najran')">Najran</button>
+  
 <button type="button" class="filter-btn" id="btn-makkah" onclick="filterGallery('makkah', 'btn-makkah')">Makkah</button>
+  
 <button type="button" class="filter-btn" id="btn-albaha" onclick="filterGallery('albaha', 'btn-albaha')">Al-Baha</button>
+  
 <button type="button" class="filter-btn" id="btn-northern" onclick="filterGallery('northern', 'btn-northern')">Northern Borders</button>
+  
 <button type="button" class="filter-btn" id="btn-boulevard" onclick="filterGallery('boulevard', 'btn-boulevard')">Boulevard</button>
+  
 <button type="button" class="filter-btn" id="btn-shananah" onclick="filterGallery('shananah', 'btn-shananah')">Al-Shananah</button>
 </div>
 
+<!--1st section shafii jeddah-->
 <section id="shafii" class="gallery-group">
 <h3 class="gallery-group-title">Al-Shafi'i Mosque (Jeddah)</h3>
 <div class="gallery-grid">
 <div class="gallery-card">
-<img src="images/shafii-facade.jpg" alt="Al-Shafi'i Mosque facade" onclick="openGalleryModal(this)">
+<img src="images/shafii-facade.jpg" alt="Al-Shafi'i Mosque facade" onclick="openGalleryModal(this)"><!--click opens modal-->
 <p>Outer Facade</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/shafii-minaret.jpg" alt="Al-Shafi'i Mosque minaret" onclick="openGalleryModal(this)">
 <p>Historic Minaret</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/shafii-view.jpg" alt="Al-Shafi'i Mosque view" onclick="openGalleryModal(this)">
 <p>Landmark View</p>
@@ -75,6 +99,7 @@
 </div>
 </section>
 
+<!--2nd section prophets madinah-->
 <section id="prophet" class="gallery-group">
 <h3 class="gallery-group-title">The Prophet's Mosque (Al-Madinah)</h3>
 <div class="gallery-grid">
@@ -82,10 +107,12 @@
 <img src="images/prophet-umbrellas.jpg" alt="The Prophet's Mosque umbrellas" onclick="openGalleryModal(this)">
 <p>Plaza Umbrellas</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/prophet-dome.jpg" alt="The Prophet's Mosque dome" onclick="openGalleryModal(this)">
 <p>Green Dome</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/prophet-night.jpg" alt="The Prophet's Mosque at night" onclick="openGalleryModal(this)">
 <p>Evening View</p>
@@ -93,6 +120,7 @@
 </div>
 </section>
 
+<!--3rd section alula-->
 <section id="alula" class="gallery-group">
 <h3 class="gallery-group-title">Mada'in Saleh (AlUla)</h3>
 <div class="gallery-grid">
@@ -100,10 +128,12 @@
 <img src="images/alula-tombs.jpg" alt="Mada'in Saleh rock-cut tombs" onclick="openGalleryModal(this)">
 <p>Rock-Cut Tombs</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/alula-sunset.jpg" alt="AlUla sunset view" onclick="openGalleryModal(this)">
 <p>Sunset in AlUla</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/alula-rocks.jpg" alt="AlUla rock formations" onclick="openGalleryModal(this)">
 <p>Rock Formations</p>
@@ -111,6 +141,7 @@
 </div>
 </section>
 
+<!--4th section diriyah-->
 <section id="diriyah" class="gallery-group">
 <h3 class="gallery-group-title">At-Turaif District (Diriyah)</h3>
 <div class="gallery-grid">
@@ -118,10 +149,12 @@
 <img src="images/diriyah-mud.jpg" alt="At-Turaif Najdi mud architecture" onclick="openGalleryModal(this)">
 <p>Najdi Architecture</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/diriyah-alley.jpg" alt="At-Turaif historic alley" onclick="openGalleryModal(this)">
 <p>Historic Alleys</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/diriyah-lights.jpg" alt="At-Turaif night lighting" onclick="openGalleryModal(this)">
 <p>Evening Lighting</p>
@@ -129,6 +162,7 @@
 </div>
 </section>
 
+<!--5th section neom tabuk-->
 <section id="neom" class="gallery-group">
 <h3 class="gallery-group-title">NEOM Future Project (Tabuk)</h3>
 <div class="gallery-grid">
@@ -136,10 +170,12 @@
 <img src="images/neom-coast.jpg" alt="NEOM coastline" onclick="openGalleryModal(this)">
 <p>Coastal View</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/neom-future.jpg" alt="NEOM futuristic design" onclick="openGalleryModal(this)">
 <p>Future Design</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/neom-horizon.jpg" alt="NEOM horizon view" onclick="openGalleryModal(this)">
 <p>Horizon Scenery</p>
@@ -147,6 +183,7 @@
 </div>
 </section>
 
+<!--6th section qassim-->
 <section id="qassim" class="gallery-group">
 <h3 class="gallery-group-title">Qassim Water Tower (Qassim)</h3>
 <div class="gallery-grid">
@@ -154,10 +191,12 @@
 <img src="images/qassim.jpg" alt="Qassim Water Tower" onclick="openGalleryModal(this)">
 <p>Main Tower</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/qassim-tower-night.jpg" alt="Qassim Water Tower at night" onclick="openGalleryModal(this)">
 <p>Night View</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/qassim-tower-view.jpg" alt="Qassim Water Tower view" onclick="openGalleryModal(this)">
 <p>Tower View</p>
@@ -165,6 +204,7 @@
 </div>
 </section>
 
+<!--7th section asir-->
 <section id="asir" class="gallery-group">
 <h3 class="gallery-group-title">Rijal Almaa Village (Asir)</h3>
 <div class="gallery-grid">
@@ -172,10 +212,12 @@
 <img src="images/asir.jpg" alt="Rijal Almaa Village" onclick="openGalleryModal(this)">
 <p>Heritage Village</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/asir-houses.jpg" alt="Rijal Almaa stone houses" onclick="openGalleryModal(this)">
 <p>Stone Houses</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/asir-mountains.jpg" alt="Asir mountains" onclick="openGalleryModal(this)">
 <p>Mountain Scenery</p>
@@ -183,6 +225,7 @@
 </div>
 </section>
 
+<!--8th section eastern province ithra-->
 <section id="eastern" class="gallery-group">
 <h3 class="gallery-group-title">Ithra - King Abdulaziz Center for World Culture (Eastern Province)</h3>
 <div class="gallery-grid">
@@ -190,10 +233,12 @@
 <img src="images/eastern.jpg" alt="Ithra center" onclick="openGalleryModal(this)">
 <p>Ithra center</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/eastern-ithra-building.jpg" alt="Ithra building design" onclick="openGalleryModal(this)">
 <p>Modern Design</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/eastern-ithra-inside.jpg" alt="Inside Ithra" onclick="openGalleryModal(this)">
 <p>Inside Ithra</p>
@@ -201,6 +246,7 @@
 </div>
 </section>
 
+<!--9th section hail-->
 <section id="hail" class="gallery-group">
 <h3 class="gallery-group-title">Aja and Salma Mountains (Ha'il)</h3>
 <div class="gallery-grid">
@@ -208,10 +254,12 @@
 <img src="images/hail.jpg" alt="Aja and Salma Mountains" onclick="openGalleryModal(this)">
 <p>Mountain Range</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/hail-aja.jpg" alt="Aja Mountain" onclick="openGalleryModal(this)">
 <p>Aja Mountain</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/hail-salma.jpg" alt="Salma Mountain" onclick="openGalleryModal(this)">
 <p>Salma Mountain</p>
@@ -219,17 +267,20 @@
 </div>
 </section>
 
+<!--10th section jazan - note webp extension-->
 <section id="jazan" class="gallery-group">
 <h3 class="gallery-group-title">Farasan Islands (Jazan)</h3>
 <div class="gallery-grid">
 <div class="gallery-card">
-<img src="images/jazan.webp" alt="Farasan Islands" onclick="openGalleryModal(this)">
+<img src="images/jazan.webp" alt="Farasan Islands" onclick="openGalleryModal(this)"><!--check extension-->
 <p>Farasan Islands</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/jazan-beach.jpg" alt="Farasan beach" onclick="openGalleryModal(this)">
 <p>Sandy Beach</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/jazan-sea.jpg" alt="Farasan sea view" onclick="openGalleryModal(this)">
 <p>Red sea view</p>
@@ -237,6 +288,7 @@
 </div>
 </section>
 
+<!--11th section aljouf-->
 <section id="aljouf" class="gallery-group">
 <h3 class="gallery-group-title">Dumat Al-Jandal Oasis (Al-Jouf)</h3>
 <div class="gallery-grid">
@@ -244,10 +296,12 @@
 <img src="images/aljouf.jpg" alt="Dumat Al-Jandal Oasis" onclick="openGalleryModal(this)">
 <p>The Oasis</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/aljouf-palms.jpg" alt="Dumat Al-Jandal palm groves" onclick="openGalleryModal(this)">
 <p>Palm Groves</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/aljouf-marid.jpg" alt="Marid Castle" onclick="openGalleryModal(this)">
 <p>Marid Castle</p>
@@ -255,6 +309,7 @@
 </div>
 </section>
 
+<!--12th section najran-->
 <section id="najran" class="gallery-group">
 <h3 class="gallery-group-title">Al-Aan Palace (Najran)</h3>
 <div class="gallery-grid">
@@ -262,10 +317,12 @@
 <img src="images/najran.jpg" alt="Al-Aan Palace" onclick="openGalleryModal(this)">
 <p>Historic Palace</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/najran-palace.jpg" alt="Al-Aan Palace mud-brick walls" onclick="openGalleryModal(this)">
 <p>Mud-Brick Walls</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/najran-view.jpg" alt="Al-Aan Palace view" onclick="openGalleryModal(this)">
 <p>Palace View</p>
@@ -273,6 +330,7 @@
 </div>
 </section>
 
+<!--13th section makkah-->
 <section id="makkah" class="gallery-group">
 <h3 class="gallery-group-title">Al-Masjid Al-Haram (Makkah Region)</h3>
 <div class="gallery-grid">
@@ -280,10 +338,12 @@
 <img src="images/makkah.jpg" alt="Al-Masjid Al-Haram" onclick="openGalleryModal(this)">
 <p>The Holy Mosque</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/makkah-kaaba.jpg" alt="The Kaaba" onclick="openGalleryModal(this)">
 <p>The Kaaba</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/makkah-clock.jpg" alt="Makkah Clock Tower" onclick="openGalleryModal(this)">
 <p>Clock Tower</p>
@@ -291,6 +351,7 @@
 </div>
 </section>
 
+<!--14th section albaha-->
 <section id="albaha" class="gallery-group">
 <h3 class="gallery-group-title">Thee Ain Village (Al-Baha)</h3>
 <div class="gallery-grid">
@@ -298,10 +359,12 @@
 <img src="images/albaha.jpg" alt="Thee Ain Village" onclick="openGalleryModal(this)">
 <p>Heritage Village</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/albaha-village.jpg" alt="Thee Ain stone houses" onclick="openGalleryModal(this)">
 <p>Stone Houses</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/albaha-view.jpg" alt="Al-Baha mountain view" onclick="openGalleryModal(this)">
 <p>Mountain View</p>
@@ -309,17 +372,20 @@
 </div>
 </section>
 
+<!--15th section northern borders - note jpeg extension-->
 <section id="northern" class="gallery-group">
 <h3 class="gallery-group-title">Lina Village (Northern Borders)</h3>
 <div class="gallery-grid">
 <div class="gallery-card">
-<img src="images/northern.jpeg" alt="Lina Historic Village" onclick="openGalleryModal(this)">
+<img src="images/northern.jpeg" alt="Lina Historic Village" onclick="openGalleryModal(this)"><!--check extension-->
 <p>Historic Village</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/northern-view.jpg" alt="Lina Mud-Brick Houses" onclick="openGalleryModal(this)">
 <p>Mud-Brick Houses</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/northern-lina.jpg" alt="Lina Palace Sign" onclick="openGalleryModal(this)">
 <p>Lina Palace Sign</p>
@@ -327,6 +393,7 @@
 </div>
 </section>
 
+<!--extra section boulevard riyadh-->
 <section id="boulevard" class="gallery-group">
 <h3 class="gallery-group-title">Boulevard (Riyadh)</h3>
 <div class="gallery-grid">
@@ -334,10 +401,12 @@
 <img src="images/boulevard.jpg" alt="Boulevard Riyadh" onclick="openGalleryModal(this)">
 <p>Boulevard City</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/boulevard-fountain.jpg" alt="Boulevard fountain" onclick="openGalleryModal(this)">
 <p>Fountain View</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/boulevard-lights.jpg" alt="Boulevard lights" onclick="openGalleryModal(this)">
 <p>Evening Lights</p>
@@ -345,17 +414,20 @@
 </div>
 </section>
 
+<!--extra section shananah qassim - note shnanah spelling in filename-->
 <section id="shananah" class="gallery-group">
 <h3 class="gallery-group-title">Al-Shananah Tower (Al-Qassim)</h3>
 <div class="gallery-grid">
 <div class="gallery-card">
-<img src="images/shnanah.jpg" alt="Al-Shananah Tower" onclick="openGalleryModal(this)">
+<img src="images/shnanah.jpg" alt="Al-Shananah Tower" onclick="openGalleryModal(this)"><!--check spelling shnanah-->
 <p>Historic Tower</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/shnanah-door.jpg" alt="Al-Shananah historic door" onclick="openGalleryModal(this)">
 <p>Heritage Gate</p>
 </div>
+
 <div class="gallery-card">
 <img src="images/shnanah-night.jpg" alt="Al-Shananah at night" onclick="openGalleryModal(this)">
 <p>Night View</p>
@@ -363,6 +435,7 @@
 </div>
 </section>
 
+<!--lightbox modal for enlarged photo-->
 <div id="imageModal" class="gallery-modal">
 <div class="gallery-modal-box">
 <button type="button" class="gallery-modal-close" onclick="closeGalleryModal()">&times;</button>
@@ -372,12 +445,14 @@
 </div>
 </main>
 
+<!--footer starts here-->
 <footer>
 <div class="footerTop">
 <div class="footerLeft">
 <a href="index.html"><img src="images/white-logo.svg" alt="Turath" class="logo"></a>
 <p>Your guide to the landmarks of Saudi Arabia.</p>
 </div>
+
 <div class="footerRight">
 <div>
 <h4 class="ftitle">Explore</h4>
@@ -387,6 +462,7 @@
 <li><a href="gallery.html">Gallery</a></li>
 </ul>
 </div>
+
 <div>
 <h4 class="ftitle">Plan</h4>
 <ul>
@@ -397,12 +473,14 @@
 </div>
 </div>
 </div>
+
 <div class="footerBottom">
 <p>©️ 2026 Turath Guide</p>
 <p>IT271 project</p>
 </div>
 </footer>
+<!--footer ends here-->
 
-<script src="js/main.js"></script>
+<script src="js/main.js"></script><!--linking javascript file here-->
 </body>
 </html>
