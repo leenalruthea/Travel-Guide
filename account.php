@@ -23,6 +23,7 @@
     $interests = $_POST["interests"] ?? [];
 
     $error ="";
+    $success ="";
         // Run the validation only when the form was submitted
         if (isset($_POST['register'])){ 
             if( $username === "" ) {
@@ -86,6 +87,7 @@
                         $_SESSION['email'] = $email;
                         $_SESSION['region'] = $region;
                         $_SESSION['interests'] = $interests;    
+                        $success ="Your account was created successfully";
                     }
                     else { 
                         $error = "Could not create your account.";
@@ -231,6 +233,7 @@
                 <h3 class="formLabel">Log in to your account</h3>    
                 <table>
                     <tr>
+                        <!-- keep the email after an error -->
                         <td><label for="loginEmail">Enter your email: </label></td>
                         <td><input type="email" id="loginEmail" name="email" required placeholder="example@example.com"  value="<?php echo $email; ?>"></td>
                     </tr>
@@ -252,12 +255,16 @@
        <div class="accountTop">
             <p class="t1">Your Personal Guide</p>
             <!-- show "Welcome back" only for logged in users -->
-            <?php  if (isset($_SESSION['hasAccount']) ) { ?>
-            <h1 class="name">Welcome back, <span id="name"><?php echo $displayName; ?></span></h1>
+            <?php  if ($success != "") { ?>
+            <h1 class="name">Welcome, <span id="name"><?php echo $displayName; ?></span></h1>
+            <p class="success"><?php echo $success; ?></p>
             <?php }
+            elseif (isset($_SESSION['hasAccount'])) { ?>
+                <h1 class="name">Welcome back, <span id="name"><?php echo $displayName; ?></span></h1> 
+            <?php  } 
             else { ?>
                 <h1 class="name">Welcome, <span id="name"><?php echo $displayName; ?></span></h1> 
-            <?php  } ?>
+            <?php } ?>
        </div> 
         
        <div class="accountBottom">
