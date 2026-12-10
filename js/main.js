@@ -268,6 +268,11 @@ if (document.getElementById("btn-all")) {
     }
 }
 
+
+//Contact Page and Landmark Events page JavaScript 
+
+
+
 //A thank you mesage show up when submiting the contact form
 
 const subbutton = document.querySelector(".submitButton");
@@ -284,6 +289,8 @@ if (theform) {
     });
 
 }
+
+
 //Source https://www.w3schools.com/howto/howto_js_scroll_to_top.asp
 //A back to the top button to go back up in the event page
 let backupbutton = document.getElementById("backup");
@@ -309,6 +316,7 @@ const pics  = document.querySelectorAll(".cardImg");
 
 
 //A code to show the status of the event
+//Date() function for current date and time
 const today = new Date();
 
 document.querySelectorAll(".events figure").forEach((card) => {
@@ -325,6 +333,9 @@ badge.className = "badge";
 badge.textContent = status;
 card.appendChild(badge);
 });
+
+
+
 
 function showArticle(id) {
 
