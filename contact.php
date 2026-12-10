@@ -136,6 +136,8 @@ $Safemessage = $conn->real_escape_string($_POST['message']);
       </li>
     </ul>
     </div>
+
+      <!--the form sends data back to this same page becasuenof action and method post -->
     <form class="contactForm" action="contact.php" method="post" novalidate >
       
       <label for="name">Your Name: </label> 
@@ -158,6 +160,7 @@ $Safemessage = $conn->real_escape_string($_POST['message']);
       <br>
       <button type="submit" class="submitButton" name="submit">Submit -> </button>
 
+        <!-- Thank you message show only after a successful submit -->
       <?php if ($success) { ?>
   <p id="whensub">Your message was sent! Thank you for contacting us.</p>
 <?php } ?>
